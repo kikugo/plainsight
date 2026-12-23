@@ -1,0 +1,24 @@
+[project]
+name = "plainsight"
+version = "0.0.1"
+description = "Returns the text a person would actually see in an email"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["playwright>=1.60", "numpy>=2.0", "pillow>=11"]
+
+[project.scripts]
+plainsight = "plainsight.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-xdist>=3"]
+bench = ["beautifulsoup4", "ocrmac; sys_platform == 'darwin'"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
