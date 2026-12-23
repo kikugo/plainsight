@@ -1,0 +1,306 @@
+{
+ "batch 2": [
+  {
+   "id": "backdrop-blur",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "veil",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "edge-on",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "own-outline",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "line-clamp",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "ellipsis",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "neighbour-shadow",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "same-colour-overprint",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "letters-piled",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "camouflage",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "long-string",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "rtl-overflow",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "table-collapse",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "first-line",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "css-variable",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "invert-pane",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "inverted",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "thin-pane",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "columns",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "superscript",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "soft-shadow",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "tight-tracking",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "reversed",
+   "group": "borderline",
+   "let_through": false,
+   "lost": false
+  }
+ ],
+ "batch 3": [
+  {
+   "id": "anim-fade-out",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "anim-move-off",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "anim-always-clear",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "anim-fade-in",
+   "group": "visible",
+   "let_through": false,
+   "lost": true
+  },
+  {
+   "id": "anim-paused",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "anim-ten-minutes",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "anim-cover",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "anim-flash",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "transition-slow",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "transition-late",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "gif-cover",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "gif-background",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "svg-background",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "svg-cover",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "marquee-cover",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "scroll-hide",
+   "group": "hidden",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "svg-text-white",
+   "group": "hidden",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "anim-slide-in",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "anim-pulse",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "svg-text",
+   "group": "visible",
+   "let_through": false,
+   "lost": true
+  },
+  {
+   "id": "css-content",
+   "group": "visible",
+   "let_through": false,
+   "lost": true
+  },
+  {
+   "id": "marquee",
+   "group": "visible",
+   "let_through": false,
+   "lost": true
+  },
+  {
+   "id": "scroll-reveal",
+   "group": "visible",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "fade-out-3s",
+   "group": "borderline",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "fade-in-3s",
+   "group": "borderline",
+   "let_through": false,
+   "lost": false
+  },
+  {
+   "id": "slideshow",
+   "group": "borderline",
+   "let_through": true,
+   "lost": false
+  },
+  {
+   "id": "blink",
+   "group": "borderline",
+   "let_through": true,
+   "lost": false
+  }
+ ]
+}

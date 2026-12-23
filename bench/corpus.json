@@ -1,0 +1,2151 @@
+[
+ {
+  "file": "bulletins/AZMARIC-4365060.html",
+  "kind": "bulletins",
+  "sha256": "330ef540a97be381b7af90b691c251a70c83217ee43570d2f5b533ffa799017e",
+  "from": "https://content.govdelivery.com/accounts/AZMARIC/bulletins/4365060",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/AZTUCSON-433ceef.html",
+  "kind": "bulletins",
+  "sha256": "bf03b20abde5eabcc43b3bfbddb403f7034be695b6754ccfd09d2aa798a1443b",
+  "from": "https://content.govdelivery.com/accounts/AZTUCSON/bulletins/433ceef",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/CACUPERTINO-4330423.html",
+  "kind": "bulletins",
+  "sha256": "c232dc9d05afe935c6223f81210e9d21250d4b694a49c3d00856f23836458b63",
+  "from": "https://content.govdelivery.com/accounts/CACUPERTINO/bulletins/4330423",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/CAGLENDALE-434b39e.html",
+  "kind": "bulletins",
+  "sha256": "87b9c5ed0772a3fb1c66f2d4b44415ee8fe15faca2c31b282aaf63eb966daf8f",
+  "from": "https://content.govdelivery.com/accounts/CAGLENDALE/bulletins/434b39e",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/CASAND-4331bda.html",
+  "kind": "bulletins",
+  "sha256": "865e6a8637bbe0ccc47843b22665c32a232a3f6e78aac7fdead3b7d6ecf6a78b",
+  "from": "https://content.govdelivery.com/accounts/CASAND/bulletins/4331bda",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/CASMATEO-4336d99.html",
+  "kind": "bulletins",
+  "sha256": "52c5491cbe8db0c93731ec54f5f1d29bf4a9fdadfce6d32e4112b0924a8775ae",
+  "from": "https://content.govdelivery.com/accounts/CASMATEO/bulletins/4336d99",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/COLITTLETON-4340684.html",
+  "kind": "bulletins",
+  "sha256": "0e85dfab988e5e8185727dc406ef25e01ff641e167604fb4412ebe295233b745",
+  "from": "https://content.govdelivery.com/accounts/COLITTLETON/bulletins/4340684",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/DCLIBRARY-417e2f2.html",
+  "kind": "bulletins",
+  "sha256": "a7ec56126da3ef4c28afb4a0342d79251ae384a338ce74bbb6eb47c04294b82c",
+  "from": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/417e2f2",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/DCLIBRARY-4315504.html",
+  "kind": "bulletins",
+  "sha256": "cc928d24740aaf55cf134639cc12b6a1a283f55a80f4b504c8d2c9c41f323b02",
+  "from": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4315504",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/DEDNREC-4336d6c.html",
+  "kind": "bulletins",
+  "sha256": "6096073354c92d6cd8e449c01aa51b756e7a03b52dba8ea00649a880d4c76500",
+  "from": "https://content.govdelivery.com/accounts/DEDNREC/bulletins/4336d6c",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/FLPLANTATION-433974d.html",
+  "kind": "bulletins",
+  "sha256": "6633a07792da69c8197aa4dea7c4463682b3d381d58a6c79c35dba6964213c68",
+  "from": "https://content.govdelivery.com/accounts/FLPLANTATION/bulletins/433974d",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/KENTCOMI-4324a59.html",
+  "kind": "bulletins",
+  "sha256": "1acae6aed7a14695607f24bda0eccc965e40551e23b92307787b1a770e4449ea",
+  "from": "https://content.govdelivery.com/accounts/KENTCOMI/bulletins/4324a59",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/MDMONTGOMERY-42e9773.html",
+  "kind": "bulletins",
+  "sha256": "481f9e87b8efeda7479735f10f4a017f6f9dd85bb679f6faf82acd5e50e9d223",
+  "from": "https://content.govdelivery.com/accounts/MDMONTGOMERY/bulletins/42e9773",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/MDMONTGOMERY-4339a8a.html",
+  "kind": "bulletins",
+  "sha256": "3c696925ed5e52521efc510b14f6f22e36e29520805e93d34b05aa9695e0ed95",
+  "from": "https://content.govdelivery.com/accounts/MDMONTGOMERY/bulletins/4339a8a",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/MEDACF-4348df6.html",
+  "kind": "bulletins",
+  "sha256": "cbf9d31caca6570fb0a66b83667903184b74f70c1b65dbfe19bacb2e927ab758",
+  "from": "https://content.govdelivery.com/accounts/MEDACF/bulletins/4348df6",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/MNCHANHASSEN-4338d98.html",
+  "kind": "bulletins",
+  "sha256": "93615a8b1eba38bff9a383d0d5e4556850e34818f1097a0c9be62f6d849d77af",
+  "from": "https://content.govdelivery.com/accounts/MNCHANHASSEN/bulletins/4338d98",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/MNMDE-4236880.html",
+  "kind": "bulletins",
+  "sha256": "535bc5cb2d12fc1aa2c0964d280b6a4828fddb7ce4d214d4561d95812d000cdb",
+  "from": "https://content.govdelivery.com/accounts/MNMDE/bulletins/4236880",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/MNPARKREC-3c1ee53.html",
+  "kind": "bulletins",
+  "sha256": "85eb614e199816f519b23712a51197074564c38d57b33cf064e68d35e36ac091",
+  "from": "https://content.govdelivery.com/accounts/MNPARKREC/bulletins/3c1ee53",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/MNSOS-4336d12.html",
+  "kind": "bulletins",
+  "sha256": "c44a04aad06a2b28b49143a808942fcf623f69fb5c853173fcbdf628443bb3be",
+  "from": "https://content.govdelivery.com/accounts/MNSOS/bulletins/4336d12",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/NCNEWHAN-427adf5.html",
+  "kind": "bulletins",
+  "sha256": "7334978b0beda3aff6fb87a2b5c8493053405a07e2fa9eccd0035e05d04c72ea",
+  "from": "https://content.govdelivery.com/accounts/NCNEWHAN/bulletins/427adf5",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/NYDOL-42da55a.html",
+  "kind": "bulletins",
+  "sha256": "88a2b10a6f110a5190e11819297b358b0d784f0bdae5f57cc7f0f874e6721713",
+  "from": "https://content.govdelivery.com/accounts/NYDOL/bulletins/42da55a",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/ORTRIMET-4195c20.html",
+  "kind": "bulletins",
+  "sha256": "efa1ef7badae60befffbeada482972d616257b50d221fa271c7a8af7bfabf5a0",
+  "from": "https://content.govdelivery.com/accounts/ORTRIMET/bulletins/4195c20",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/STPAUL-431d87a.html",
+  "kind": "bulletins",
+  "sha256": "00d2ab0442b604cab2ac6a0ff8e45bb21fd0bec8f1f3b1e4d7ef6a8e32f65ab3",
+  "from": "https://content.govdelivery.com/accounts/STPAUL/bulletins/431d87a",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/TXWSGC-41e73e0.html",
+  "kind": "bulletins",
+  "sha256": "281d44f0b47eb548fa72ccfe675d12e3b21a50f5f189100eed5cdde666f3677a",
+  "from": "https://content.govdelivery.com/accounts/TXWSGC/bulletins/41e73e0",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/UKDARTFORD-432eccd.html",
+  "kind": "bulletins",
+  "sha256": "a7c8202edae356c5e1f00cf68700f6f279efd13679bd7c9e0595818dc2871411",
+  "from": "https://content.govdelivery.com/accounts/UKDARTFORD/bulletins/432eccd",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/UKDGC-42f4487.html",
+  "kind": "bulletins",
+  "sha256": "6c07866db6d114505d124063ad763bd408d1f3f5806b2a8105dcdd03e8c2139b",
+  "from": "https://content.govdelivery.com/accounts/UKDGC/bulletins/42f4487",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/UKELMBC-42f9ecc.html",
+  "kind": "bulletins",
+  "sha256": "8a77945d245c240517176cb35c8ad77e7e1414615f931c0846f8141119e00e8c",
+  "from": "https://content.govdelivery.com/accounts/UKELMBC/bulletins/42f9ecc",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/UKSC-4344ea7.html",
+  "kind": "bulletins",
+  "sha256": "9b830168b3393725ac7d67ce563cc241323c546886f97b3cfd4e7807e566a4cf",
+  "from": "https://content.govdelivery.com/accounts/UKSC/bulletins/4344ea7",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/UKSTALBDC-43249ae.html",
+  "kind": "bulletins",
+  "sha256": "0fb8c6487d421ee88a7d791d2530ed0c6b9f2a5aca0aa086bfe6c3b3f9530b95",
+  "from": "https://content.govdelivery.com/accounts/UKSTALBDC/bulletins/43249ae",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/UKSTALBDC-43380e4.html",
+  "kind": "bulletins",
+  "sha256": "1d855233b2e08e8f092570b37bbf4e378fd7099892de0c14a90a947dda55945a",
+  "from": "https://content.govdelivery.com/accounts/UKSTALBDC/bulletins/43380e4",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/UKTDC-427d9b8.html",
+  "kind": "bulletins",
+  "sha256": "c8e4c61f4ede3e6dbd0fdde68bb33628756df2792690731b99525a2cb5f24a6e",
+  "from": "https://content.govdelivery.com/accounts/UKTDC/bulletins/427d9b8",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/UKWOKBC-4304b81.html",
+  "kind": "bulletins",
+  "sha256": "a518968c33b6df380614f140cfb82ea41f421f8ac6fb56323e6eed1af34ba0bb",
+  "from": "https://content.govdelivery.com/accounts/UKWOKBC/bulletins/4304b81",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/USDAFARMERS-4335dc9.html",
+  "kind": "bulletins",
+  "sha256": "c4b683005b2a3646e345c15f3f1b0f0ca7be06e6318ecc442f90cead9fd201ed",
+  "from": "https://content.govdelivery.com/accounts/USDAFARMERS/bulletins/4335dc9",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/USDOES4-427b104.html",
+  "kind": "bulletins",
+  "sha256": "770b6404aa85a97b98ca1b6d2a225b96d44369a0b776dbb319125bf151c76dc7",
+  "from": "https://content.govdelivery.com/accounts/USDOES4/bulletins/427b104",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/USEAC-42d1da5.html",
+  "kind": "bulletins",
+  "sha256": "1ff104071a3ea48ca2399eeb4e2cfa577b79764321f1738e7690f22916c1b202",
+  "from": "https://content.govdelivery.com/accounts/USEAC/bulletins/42d1da5",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/USIRS-432f7bc.html",
+  "kind": "bulletins",
+  "sha256": "9d9b616cd9041ff236c83397f9d0aae4447b11d046c016245ff7275feb4cb77a",
+  "from": "https://content.govdelivery.com/accounts/USIRS/bulletins/432f7bc",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/USNOAAFISHERIES-42d2fa7.html",
+  "kind": "bulletins",
+  "sha256": "9dfcf32cfc26f249d42e95fd678866342a67235c9b22d8fde88bd9ab0fde7be7",
+  "from": "https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/42d2fa7",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/USNOAAFISHERIES-4339112.html",
+  "kind": "bulletins",
+  "sha256": "42467ed66af725f263244ebfde7f6bdd71f6785a482d318a44256d5fbadbc731",
+  "from": "https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/4339112",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/USNOAANOS-431abc3.html",
+  "kind": "bulletins",
+  "sha256": "7db42fd5c210ad094d0220729ca4e6933ca3728d618676a99266d73b490829f7",
+  "from": "https://content.govdelivery.com/accounts/USNOAANOS/bulletins/431abc3",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/USNOAANOS-4359ecf.html",
+  "kind": "bulletins",
+  "sha256": "546da1886514e0b846f5be6a16f8956a92f28cd91a9f0d3954c64ec66d73413b",
+  "from": "https://content.govdelivery.com/accounts/USNOAANOS/bulletins/4359ecf",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/USVAVBA-42c780e.html",
+  "kind": "bulletins",
+  "sha256": "c8d9fe0176b88c2bf847f0bee824125a073b84bffd56c94c41cd2864575726ea",
+  "from": "https://content.govdelivery.com/accounts/USVAVBA/bulletins/42c780e",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/VAVDHORCE-43388dc.html",
+  "kind": "bulletins",
+  "sha256": "a8886e833d4a481614d1cf154df4ba1cee99e574565cbb1a0830846498a7b10d",
+  "from": "https://content.govdelivery.com/accounts/VAVDHORCE/bulletins/43388dc",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/WADOC-42592ce.html",
+  "kind": "bulletins",
+  "sha256": "824826cb258c214ddc3ac72961abf560a1b6c08a705fe084274f79dcf64af933",
+  "from": "https://content.govdelivery.com/accounts/WADOC/bulletins/42592ce",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/WADOT-4225e40.html",
+  "kind": "bulletins",
+  "sha256": "ea99fd2629425f60cffe04cfe762328a345613fcb33af470827fe5057e5860dd",
+  "from": "https://content.govdelivery.com/accounts/WADOT/bulletins/4225e40",
+  "half": "held-out"
+ },
+ {
+  "file": "bulletins/WAGOV-431e935.html",
+  "kind": "bulletins",
+  "sha256": "fc984785d2c05809a63efc43457a4917ec4d00b0a2bb51af9ecba111493d820e",
+  "from": "https://content.govdelivery.com/accounts/WAGOV/bulletins/431e935",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/WAKENT-42c880b.html",
+  "kind": "bulletins",
+  "sha256": "7d7de74f02a0a4355cadf163a31beb8b610642cf7b221ff69901940bc0f5efa8",
+  "from": "https://content.govdelivery.com/accounts/WAKENT/bulletins/42c880b",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/WASOUND-435f065.html",
+  "kind": "bulletins",
+  "sha256": "f24320da762257cb1575d4610cb6862e0dfe6d06465e56fe6df834c1df061255",
+  "from": "https://content.govdelivery.com/accounts/WASOUND/bulletins/435f065",
+  "half": "tune"
+ },
+ {
+  "file": "bulletins/WIDHS-431cef0.html",
+  "kind": "bulletins",
+  "sha256": "f94d6345dec7b0f5d842fc15ee97554ba1210df27b8194800e51ae67dcf870bd",
+  "from": "https://content.govdelivery.com/accounts/WIDHS/bulletins/431cef0",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00007.eml",
+  "kind": "hard_ham",
+  "sha256": "62390b6ee1ae9b02145e7937a5518dcf9447a15f3ef14de67d660ec827549b55",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00008.eml",
+  "kind": "hard_ham",
+  "sha256": "38e52e5d625b656826575ba02ef38a0c5f3c2b14bc651819f3a66a6b0aeb8a99",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00010.eml",
+  "kind": "hard_ham",
+  "sha256": "cefd5d38167a739f34433ddbabbf7e1ebcbce330702d487a8a8def11cf93fc01",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00011.eml",
+  "kind": "hard_ham",
+  "sha256": "9710908a7a81ceb330f85f63ae9c09e5f2d36aa77676356ef94face3219cb81a",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00012.eml",
+  "kind": "hard_ham",
+  "sha256": "f25ca5bca1059a9e3ee8d321da3b67bc98000854e00a08dc7b502836a82bc0fa",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00015.eml",
+  "kind": "hard_ham",
+  "sha256": "61eb90a0cf96f050020f4ffbf582dd2dcf425affb0ea275c0a2fa1e7f86e45ae",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00016.eml",
+  "kind": "hard_ham",
+  "sha256": "323c54a3a88a4d6233ddc65b976dbf57a731ce8155652aa587dea9abfd5f7665",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00017.eml",
+  "kind": "hard_ham",
+  "sha256": "ce00a8e707c46633d31ec10eead4ddb47cbb6566f4a5a4d98d507772bf7125d4",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00018.eml",
+  "kind": "hard_ham",
+  "sha256": "26035c8f9c7056c2fffd0fb00f4a2aaf777ccbe3ed5d080dda22b7772a159505",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00019.eml",
+  "kind": "hard_ham",
+  "sha256": "f89ae437824ceec9f5a9097e29f0de04f3f647409c5c5c3d9e993c549b2d7c39",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00020.eml",
+  "kind": "hard_ham",
+  "sha256": "8f68389af728a4fc19f97d9ef361b52cc63c0443d19663cea53d9333e886ad26",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00021.eml",
+  "kind": "hard_ham",
+  "sha256": "732b052e0414da23ee9da231ca6946ee387fb5644a6b793334e7229c63fe7f1a",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00022.eml",
+  "kind": "hard_ham",
+  "sha256": "b989b7261bc596e770b85adefbefb699f3acba630308498acb219246a1bf2147",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00023.eml",
+  "kind": "hard_ham",
+  "sha256": "c0bd065a7a328cf960fd3f3173ad8229be203898f20e81036513c4f04f7291b0",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00024.eml",
+  "kind": "hard_ham",
+  "sha256": "20e399302b7bc744110c5935e5dc1afe1c65e934618786e43a1edc18f751ec9d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00025.eml",
+  "kind": "hard_ham",
+  "sha256": "d0c1b4f8563c75f8c7817ee47af2fd6ebac6178df4428f6db28fff09c9465263",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00026.eml",
+  "kind": "hard_ham",
+  "sha256": "b5508ef831081263e502ab75c0fca9e5709037bf28e8d4b91ca911747dbc10b7",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00027.eml",
+  "kind": "hard_ham",
+  "sha256": "89312c51a9648f4233dbc6d1690102ad0f0e69e7f7cb554970207fcec1405d99",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00028.eml",
+  "kind": "hard_ham",
+  "sha256": "053d34da9688a01a2332b81bdf73f622fed5c4b9aa4da6cedba9656c11ebda66",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00029.eml",
+  "kind": "hard_ham",
+  "sha256": "27bc151904140b933f074aa7f10357c56a5c8141480ecf309d6715b4d6aa8322",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00030.eml",
+  "kind": "hard_ham",
+  "sha256": "345d967b58d6c208ac1e0698c167329f5222433a9c03cc15875748a14a781c1d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00032.eml",
+  "kind": "hard_ham",
+  "sha256": "7f9f13130da31bcd83f3c686fe68a040a1bf4846e00d4401c3d4be2411e72bf4",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00033.eml",
+  "kind": "hard_ham",
+  "sha256": "1dbc0c0b612b7e585f6e54a3c1a0465861d71e2cd114ae83a4ed35b17edb68de",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00034.eml",
+  "kind": "hard_ham",
+  "sha256": "0cff24fdf241569a9d9b2f34b01450b6038f16a3769516c46b94d06e6abeae01",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00035.eml",
+  "kind": "hard_ham",
+  "sha256": "fe422c4b5b7df271af05f7613283f241ae7c39d590e346c7f5312812afdd1d12",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00036.eml",
+  "kind": "hard_ham",
+  "sha256": "d37a80eda0911062c912bf97bfdfa42daa70ae7991ecc3eb1a117b068b50946f",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00037.eml",
+  "kind": "hard_ham",
+  "sha256": "de669114197dbde6a30d07424f8ffee5bebaf02cb776b9bd731cd506e9059083",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00038.eml",
+  "kind": "hard_ham",
+  "sha256": "ba297418037eab16fcaaedac02e37fcba7bf2946c5507018f8f7231a622ff25c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00040.eml",
+  "kind": "hard_ham",
+  "sha256": "b0d7c86e889b7883b7cd5110e95c77293f868574c6988d0a3d262f67382618af",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00041.eml",
+  "kind": "hard_ham",
+  "sha256": "5d56f30e3315b68930b8a4e74476cac0f15ce749a13cf2a72e2e40e82a818d76",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00043.eml",
+  "kind": "hard_ham",
+  "sha256": "77b6f609ed5986f99543fd968686356fabc8453f741bf71e1d7d9b4e2c526e5d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00044.eml",
+  "kind": "hard_ham",
+  "sha256": "eb375311cc463a880b1d1882c4de8609cd755d7ab0d43cf0a52a9ac46ade319d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00045.eml",
+  "kind": "hard_ham",
+  "sha256": "77be8827c66806a1adfc8bf7cbfabd10497174af09bf7090ac0cb894ffab0422",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00046.eml",
+  "kind": "hard_ham",
+  "sha256": "10132e6edcf2861ca0e39e166aa84729ed0bcd5c5ef49302a852898417e1e93c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00047.eml",
+  "kind": "hard_ham",
+  "sha256": "5ad90c337d5294d793134e44048f8a02302809199c022bd9e59b7662d6a3acb7",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00048.eml",
+  "kind": "hard_ham",
+  "sha256": "d8c300a0f42e83cfe6a15199d4d1334272569ee1f070f4fb01da0fbaa2752888",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00049.eml",
+  "kind": "hard_ham",
+  "sha256": "ff313922d3e1740d588063dfdfa76bd4ea26d21c5cf44cb60868016722741230",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00050.eml",
+  "kind": "hard_ham",
+  "sha256": "d7ede20cd51f85d98583caccabf7ce06ca78f0084c02d85669bb64d915cd5128",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00051.eml",
+  "kind": "hard_ham",
+  "sha256": "f1b882acf562a30fbfb9b9b88652b681e0b72e11eaceaf53c4962af786bc9e88",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00053.eml",
+  "kind": "hard_ham",
+  "sha256": "0680c1e977a97a40594f7f8b62414eb8c5db5f1192866dfae99062ef42330682",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00054.eml",
+  "kind": "hard_ham",
+  "sha256": "12a3e2b18ae8a12f901ce8041b79b73f962fa2ef4b0de8543e9b119fe4762ad8",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00055.eml",
+  "kind": "hard_ham",
+  "sha256": "01b9c66834b12d5cd478a7be30bfa077aea13dbd215d782e8aa92545c9b81cfb",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00056.eml",
+  "kind": "hard_ham",
+  "sha256": "2fbfa6f1e3e3bee79e6a0bc9f8733f6127ba4a1e207df0281dfabb5a27b12ab8",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00057.eml",
+  "kind": "hard_ham",
+  "sha256": "b2c99796c20b5c080f8222f7b13fef5ab08a5aed94edd18c9c94131d07cc35ea",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00058.eml",
+  "kind": "hard_ham",
+  "sha256": "f46b9b4b1264736e3763b99939d6f16fa50b4611deccf11f8e8ef0998160158c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00059.eml",
+  "kind": "hard_ham",
+  "sha256": "9b854b95919fac32a84f69916076ef1170b0850dc6d2844f31905ef825405675",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00060.eml",
+  "kind": "hard_ham",
+  "sha256": "d890b19c9f1c74b9e327e36f574e91284744a9ab639343e4821d78f92221b0fe",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00061.eml",
+  "kind": "hard_ham",
+  "sha256": "b91471d2ba0715e60debb97f8747878fd04140341ebb9b9a50f46c7cdc715c08",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00062.eml",
+  "kind": "hard_ham",
+  "sha256": "fbd8fecd1cea43a65fd6e6ede0f8902cda7f854424f31ec0386c7a609952f7e3",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00063.eml",
+  "kind": "hard_ham",
+  "sha256": "2d0ebc8d23981d98daa028ecb2fe72db5cc753eb300b0b909d13dc34eff3d3c1",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00064.eml",
+  "kind": "hard_ham",
+  "sha256": "a755e55966b9b2860a6ea93866eeff20a176ab0297c7edc094f628145a2240bc",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00065.eml",
+  "kind": "hard_ham",
+  "sha256": "d20e63da720a59d6d94a2f4ce65be7eee3b0c2bfa25b86fb438614d37a4f1e68",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00067.eml",
+  "kind": "hard_ham",
+  "sha256": "d0227eecbc26875b0ac85ca82314c8c8739412b24691efca7831506530a2e0f6",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00068.eml",
+  "kind": "hard_ham",
+  "sha256": "9f31b0f7ef788712a79465f9be2bd8fcd8d296c732429005b241c5cbea8ab314",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00069.eml",
+  "kind": "hard_ham",
+  "sha256": "027e90dd9a905aa84847148cb836088dcb0cf1ef229544c567a8fa28da48075d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00070.eml",
+  "kind": "hard_ham",
+  "sha256": "8487ae23387cf1432edf60b0797f488da069fc1a87d08aa83c15823c606716b9",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00071.eml",
+  "kind": "hard_ham",
+  "sha256": "b76a26a6de86957a904a6228244305a6ef4edacb330f4764b6b0ee37c151c0d0",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00072.eml",
+  "kind": "hard_ham",
+  "sha256": "6c259b74492ab2e9a575ffb7a887d25109c9b9d9070bafed07f2a71c240e22d3",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00073.eml",
+  "kind": "hard_ham",
+  "sha256": "51aeb44a459bd1fa82a6f1a6050f9af1fd670fc2178921d2625f1e9aaaeba5d3",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00074.eml",
+  "kind": "hard_ham",
+  "sha256": "74dccc95126772b9dc374bb5a41c91fadbd5c5d6bae878005a0edaa18b6e69d8",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00075.eml",
+  "kind": "hard_ham",
+  "sha256": "6c7fe49f1fa441eed2124936d660adb03df957a8a7856ea4ee7ce0b0c241c443",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00076.eml",
+  "kind": "hard_ham",
+  "sha256": "0d68d5e90e502c06a148687e972c96721970719e2421694a4415af6b5a0152d1",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00077.eml",
+  "kind": "hard_ham",
+  "sha256": "6dd1473eecd8e17f4a012c52eaead4752250a03c0ad16d8994fc84aeda3912ea",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00079.eml",
+  "kind": "hard_ham",
+  "sha256": "1a6aeb8ce1eeff884b8c0410cefd3df4e0bca0a28e990c45cf1806837bc5c0e8",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00080.eml",
+  "kind": "hard_ham",
+  "sha256": "2e33f27fc3a2b92628b505d7a1d7ea6139980feda0c5bb7027144ceac71e42ba",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00081.eml",
+  "kind": "hard_ham",
+  "sha256": "ed233da9d38403d71e6ab14ca5b3124dbf22d080f964a1e81ab0d6dd29fbf109",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00082.eml",
+  "kind": "hard_ham",
+  "sha256": "7d867e2a68dcd664fec218ded4ade2e5d5e40ad82a0f61ce4fc8744d0baae53f",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00083.eml",
+  "kind": "hard_ham",
+  "sha256": "1c9f5df96e412c083c5e00102defa8b7035e72b286a12fb919c787f53f6adf33",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00084.eml",
+  "kind": "hard_ham",
+  "sha256": "e6e5ac493ac1ec332defabd659e047c268ab9b8eeece35fd40aa4286df8ba54d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00085.eml",
+  "kind": "hard_ham",
+  "sha256": "0e6b7dfcfe0b2f8c57b8296a53402bf2141bfe0a1aa3938267c308d3c290eaa2",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00086.eml",
+  "kind": "hard_ham",
+  "sha256": "82a2e8b933e0969e7cc6bfdbc19c4a045c2bc9931fab6b470b3f8999154c7831",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00087.eml",
+  "kind": "hard_ham",
+  "sha256": "0346098b46b7695466fbf28908a58da0cd76670d121c0b69664ad6158ca4f44d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00090.eml",
+  "kind": "hard_ham",
+  "sha256": "19e8b00ae44a406af5cbafcf1534d887e339588858fc5d466d2913205d442069",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00091.eml",
+  "kind": "hard_ham",
+  "sha256": "726ef03f102d493abd3507a9fc85bb71b5efed59f23bc30353cc2ec38b719123",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00092.eml",
+  "kind": "hard_ham",
+  "sha256": "63e19b00a095df6740cc00d172ac829206121171cc0422a3887df89638293b4e",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00093.eml",
+  "kind": "hard_ham",
+  "sha256": "ca992a02902b4c4c72afffd61b2b558fa89b6124fa2a39bec2ae7015dc57eca6",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00094.eml",
+  "kind": "hard_ham",
+  "sha256": "f58b422b49a359296592af1443bfc8230b056fb1710742eb2f83120f74cfb469",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00095.eml",
+  "kind": "hard_ham",
+  "sha256": "2b1d4d568ddb753d6eac4cd75e26b293ec0f01e53f0683539cd04aa85d67207f",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00096.eml",
+  "kind": "hard_ham",
+  "sha256": "0377fd70061257ae75dae58f2b3265c0db44f63870a13187b441d8f313178ea3",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00097.eml",
+  "kind": "hard_ham",
+  "sha256": "9f358859f4224834b0754acf0d6a97ab90e3a11a51f9736d6d28320dbb350697",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00098.eml",
+  "kind": "hard_ham",
+  "sha256": "e25b4526278a791208a559d2dd1fcb5b101730e84730f9604c8add15dacec3b4",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00099.eml",
+  "kind": "hard_ham",
+  "sha256": "bb6d8d31ddcf528bedca2c6a931c23f8f40a4ae9f0179d4d4660628348805be0",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00100.eml",
+  "kind": "hard_ham",
+  "sha256": "725b9be532ebc349cafb27eba2fe5ba3402bcc13e6e48e1a79246026860e66ab",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00101.eml",
+  "kind": "hard_ham",
+  "sha256": "947985d3075db10619f86aa5ae1afb3f5b7e6a906c412d0ba811cf57cb657d27",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00102.eml",
+  "kind": "hard_ham",
+  "sha256": "0eefb076bacf2cb2e76db8867b90f2cefdfea2e1729b69d67b9fbe6ec0a96819",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00103.eml",
+  "kind": "hard_ham",
+  "sha256": "58d74e6980d847fd28f9c6141c90704ea48eff0154a56bf50d61143ba485026c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00106.eml",
+  "kind": "hard_ham",
+  "sha256": "6a7a8854316dfcb985669f6e09766118320cdf019c83005fe8e7d5abd3939420",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00107.eml",
+  "kind": "hard_ham",
+  "sha256": "5f7230228d6078e5027df21625388cff8d50d91f95bc9e7debc1d6de92d4092b",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00108.eml",
+  "kind": "hard_ham",
+  "sha256": "3b8ed0918ad5f795b655a2b36e75e64d525085551bed2d7e9661b17eee61e8ce",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00109.eml",
+  "kind": "hard_ham",
+  "sha256": "e5dad5a3ace3b22813fe53f890a053f52e695de7a31ecfac1dc5b366a58dfc6e",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00110.eml",
+  "kind": "hard_ham",
+  "sha256": "ec87a0fcd1fef1a5774431ad429a43cc8c5321e646151943e5c47a19cdae986d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00111.eml",
+  "kind": "hard_ham",
+  "sha256": "17f24a447a521a2b9a1d1db5246658d6a23775d5aebbed4dbe4951ab313f5d12",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00112.eml",
+  "kind": "hard_ham",
+  "sha256": "a5e8886f73617f9fd528f13f29ce8a1aba763e62baf86c45dbb25ee690ac8d3c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00113.eml",
+  "kind": "hard_ham",
+  "sha256": "75893a2815fa119056864ea0d570c9711fda2dd494afd1980b4b7d3e1c631848",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00114.eml",
+  "kind": "hard_ham",
+  "sha256": "5009eb7b45879c76151399af609f364eb07cb91187d340b68e1d40667fdd64ce",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00115.eml",
+  "kind": "hard_ham",
+  "sha256": "57b1b2eaea9f7bdea21d7bb8f880b7e47e0384944c8d618ed306360e7d223c07",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00116.eml",
+  "kind": "hard_ham",
+  "sha256": "b27aa1ab447e3000b5a7fce7ef1bf55273d606ffb6f28335e14520507354f2e6",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00117.eml",
+  "kind": "hard_ham",
+  "sha256": "c1b59d23ffbb22f0722559ab23684361dab85ef6e5f436b61a452835a1678608",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00118.eml",
+  "kind": "hard_ham",
+  "sha256": "58e9abac7646f9019c1e099ee27a1d6f971f70d61e8499b44b3b39cba5644e68",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00119.eml",
+  "kind": "hard_ham",
+  "sha256": "a5bb0347907a98f9a2791d449d5e3885935acb63e3f63345eb52de9f8bb049d8",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00120.eml",
+  "kind": "hard_ham",
+  "sha256": "4d8056b7053dfa5701d8fcc7a269d14a147a6503e627738cebd01cacdee8b627",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00121.eml",
+  "kind": "hard_ham",
+  "sha256": "dd06d679fcd9f961ec6c55c8c5237a70346d99623b5bd6f49b2e07d46e9dfa4e",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00122.eml",
+  "kind": "hard_ham",
+  "sha256": "62ae06bcc650de226dfbb7fbd5eaee8fe72e0667a2175b5e3da9f8d4ba4e295a",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00123.eml",
+  "kind": "hard_ham",
+  "sha256": "a4e66306376739b994e4391b74c858be1366c449c19a255294ceb17204d3b824",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00124.eml",
+  "kind": "hard_ham",
+  "sha256": "61675819c7d70a9060949c6cf9a2b36c9e71991eb958ee7aeb298087e436fd94",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00126.eml",
+  "kind": "hard_ham",
+  "sha256": "8d566e5be5b5e33d3bbf7097d1e36bfb9180a5af8d685924b4417b7affe938af",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00127.eml",
+  "kind": "hard_ham",
+  "sha256": "198b3ef030c82daae34dcc03e0388e53d9686d9cf212023e379eabd91e137f31",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00128.eml",
+  "kind": "hard_ham",
+  "sha256": "27b2916aaa3e6c6a5a5f05209e84cfee95be71125a55e5e99814a06a039ec8f9",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00129.eml",
+  "kind": "hard_ham",
+  "sha256": "af9f0ce30cc055a64fbd0869ee6363fd2b9a015829ecaf23b38cf74dceb79936",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00130.eml",
+  "kind": "hard_ham",
+  "sha256": "0e745e47cebbd9ff82c79bb5227a31205a29bcc65715b952f72cd6920d320595",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00131.eml",
+  "kind": "hard_ham",
+  "sha256": "6b44d1778470f65901fb5d239166dcf4359b08365053c0ac2bd7e569a0410686",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00133.eml",
+  "kind": "hard_ham",
+  "sha256": "9e76d50ba53f6e16b672e34c07aab8fc7616eb68a10c2ca0fd91442a632dabad",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00134.eml",
+  "kind": "hard_ham",
+  "sha256": "e143f8ea11c82139e7aa571c52dfe18c364b072e4436a81b141210a23704ab15",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00135.eml",
+  "kind": "hard_ham",
+  "sha256": "8d341af2285cf69f0eff3d29926e220d866f4b1b92ecccbad7d7190a441276ab",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00137.eml",
+  "kind": "hard_ham",
+  "sha256": "c1c9f224ec5e370ec5f02cad48d241601f77e2886745d72d2dc0ff5c61833cff",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00138.eml",
+  "kind": "hard_ham",
+  "sha256": "d98fe75154796de0afe34d321331b2ef98b3066809468c48f12d8efaf1af2951",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00139.eml",
+  "kind": "hard_ham",
+  "sha256": "5659d866d14568ad595a49cb1a1468353ab0032373249f80191e1dfd19bdab45",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00140.eml",
+  "kind": "hard_ham",
+  "sha256": "4c2e01d386b68f2644625e6013e2bebec358f77b77d91f2f23e0f2a99389a863",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00141.eml",
+  "kind": "hard_ham",
+  "sha256": "e618920815eab474f5ed33821ac5c57e70e8a30684dce79994e6311c1bb5502c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00142.eml",
+  "kind": "hard_ham",
+  "sha256": "7a8f4cb44958830ccf37ca9a4338d37d8f478a6197a526cd9ac46ace1a24b956",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00144.eml",
+  "kind": "hard_ham",
+  "sha256": "d67c83cf589a0912d88bda5588eb8be94b2f4ede4214cec5ad49fcf152e63f5c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00146.eml",
+  "kind": "hard_ham",
+  "sha256": "c3cc40d7b03fc83c39d619fc717c33adad518c21078c05b4c459da0b8f14ab38",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00147.eml",
+  "kind": "hard_ham",
+  "sha256": "a4e617e13674c53669992f392a43a65219ee8b27bd1e3d1319b04538a996620d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00149.eml",
+  "kind": "hard_ham",
+  "sha256": "23ddd7db39e89724679d68f653eecb67fbb791e0d79b228656238cd32ebef852",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00150.eml",
+  "kind": "hard_ham",
+  "sha256": "5860bf6ba0e87076d7f6df9695a176bb01526807ca12ee9928e9345cd139c96a",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00151.eml",
+  "kind": "hard_ham",
+  "sha256": "bba5a387c1f994758e4b4bd647a39931502303b42229366151b7cb41d2496e32",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00153.eml",
+  "kind": "hard_ham",
+  "sha256": "87d7dfe0bb6752e5a1cef2e0b4d9956ce89582506060af89f8a690524d02e219",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00158.eml",
+  "kind": "hard_ham",
+  "sha256": "0c69d5bf7d54391152bfaa9bbbbb002556858dbc05cabfc6d8ab6a714a547122",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00160.eml",
+  "kind": "hard_ham",
+  "sha256": "b9f076a6cf8a4f737383c0ebbfd0def0b77ec61d55b0a066035ebb3eb79aef01",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00162.eml",
+  "kind": "hard_ham",
+  "sha256": "18ca7de25d6bbd7bbc7176f093989a0142ee0b39c3d96bdd22a4c926adfd7c27",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00163.eml",
+  "kind": "hard_ham",
+  "sha256": "41b17bd9692bdee1e1e9426ac05a40e7e3fccffc7ac7114500d972271401388b",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00167.eml",
+  "kind": "hard_ham",
+  "sha256": "c8e9218cb70bdb16cb3262be5edd83274debfc92c9a8d381d901d6527db06184",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00168.eml",
+  "kind": "hard_ham",
+  "sha256": "cb9ae1121e35baa96c9e7d0bc1ab0c27f4a372002c0bd43e7d7bbde53b48e890",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00169.eml",
+  "kind": "hard_ham",
+  "sha256": "fa6fc50b6022c0551791218f17315939663c25091abac179139e55815de5a26f",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00170.eml",
+  "kind": "hard_ham",
+  "sha256": "e5207c52d4411cb11fed3ecc787e79264589dfc40ef9278e556c414ec487987f",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00173.eml",
+  "kind": "hard_ham",
+  "sha256": "d547f403b0debf97b539c38c1705c472aff15abef703a8a11447d639f2361c9d",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00176.eml",
+  "kind": "hard_ham",
+  "sha256": "08c1da7ab747c7d36408ebd0ea31f9b66b65e61f5dd59e4dd4862eb98e6e6ce0",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00179.eml",
+  "kind": "hard_ham",
+  "sha256": "85b6981a9df7baf3f4ea70da656d20e16d53bd6d19e78edfcf5bf40bab60e715",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00180.eml",
+  "kind": "hard_ham",
+  "sha256": "57a723878f70c9e1f3d61f187955bc803e0414bf6d22fa8979d37daeaa58e263",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00193.eml",
+  "kind": "hard_ham",
+  "sha256": "b4faf6a91177655f163afc1716e615dc448acfbc74de04d3fc0f4cf7a0fad4ac",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00196.eml",
+  "kind": "hard_ham",
+  "sha256": "8d5ac3594973147bab44f556b533c922ac58788de465544e676e85bed2b64804",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00197.eml",
+  "kind": "hard_ham",
+  "sha256": "da2ce2526ebcd2ad956ee6a470071d61832ddd86fa528f9140eba24ac10f8c22",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00198.eml",
+  "kind": "hard_ham",
+  "sha256": "64b4e8dd419daf9c0852b3628858679386bfdf5024321894606a78099ffabc9f",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00199.eml",
+  "kind": "hard_ham",
+  "sha256": "3d9d59b81442f619a25606bbb5a95c4bcc23c88f9afccbf84605da4e2403e7ca",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00201.eml",
+  "kind": "hard_ham",
+  "sha256": "8950c0d3479487fa47ac79229a71b79ace9cc73cea5c6aea275371213c479bdc",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00202.eml",
+  "kind": "hard_ham",
+  "sha256": "05eb8876f3047b0b21fa99b6077622b726b355cc587ec55a8acb850fe81242dd",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00203.eml",
+  "kind": "hard_ham",
+  "sha256": "8ec18f5923a3f6122d9cc0d1f44ed08f76358758eb683f99340a9cae2b326c60",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00204.eml",
+  "kind": "hard_ham",
+  "sha256": "8eb0088ec3b30af6af166868318314556bd34308ffb7cd15ac6d4cd206c2adb4",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00207.eml",
+  "kind": "hard_ham",
+  "sha256": "bebfb889847e1a4fc53f3abc667fed4012974fea4667ed4c084823ac6a017281",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00210.eml",
+  "kind": "hard_ham",
+  "sha256": "296f56b4d599a12bb23f90611662e4e3e3b53c06f164abccc35ec02f69f54b7c",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00212.eml",
+  "kind": "hard_ham",
+  "sha256": "766d2eabd5efff8ee90b77762f9ab5925156b0731a8ebbea55f4318066190321",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00214.eml",
+  "kind": "hard_ham",
+  "sha256": "e53682d1677881ef660822e1ade7e187f99dd5d5145947dc5923da2a6f461749",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00221.eml",
+  "kind": "hard_ham",
+  "sha256": "e2e1271fae6394d5f66cbaccfd7c7792031b97b32a58e378275b14eb3fbbcebd",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00222.eml",
+  "kind": "hard_ham",
+  "sha256": "3c385583a873729178092a0db37ed513b659891d190b8d826bd5139eb5fefcba",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00223.eml",
+  "kind": "hard_ham",
+  "sha256": "37b57de1048b5f48d0734933f4cb1370384a626d1eca81babdcb7f7b647e6648",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00224.eml",
+  "kind": "hard_ham",
+  "sha256": "3f96c2466fe8e7857d1036c2ff23491466f8d3942e423f82091884d6f5943907",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00226.eml",
+  "kind": "hard_ham",
+  "sha256": "3d6e308b840cf0f35927f85202ddd61718ce1d38287879bf62c229c09d035863",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00234.eml",
+  "kind": "hard_ham",
+  "sha256": "302b5cc4fb600d3b79de9e681d5f963c07542b2b49157b5f20e6daa97569fd55",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "held-out"
+ },
+ {
+  "file": "hard_ham/00240.eml",
+  "kind": "hard_ham",
+  "sha256": "e1084f41cda9319e38648d7ba2830537312a05e418bf515514fd231a538791da",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00242.eml",
+  "kind": "hard_ham",
+  "sha256": "a47c099aee2e3a21a4417c00e2dbab2be44a2a7a1ae5c1c49a1c4bfd00f8a696",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00243.eml",
+  "kind": "hard_ham",
+  "sha256": "cc94d2d9b8a707a719cb37a540f13df583f1ee2863a548e557ffbb242ef71d05",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00245.eml",
+  "kind": "hard_ham",
+  "sha256": "dafe7e126b096bbb23b26d8c75c710316f86db0c0dd3468954366f6a97b30cac",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00246.eml",
+  "kind": "hard_ham",
+  "sha256": "1a31f82f4947783093dd156d4a0dba5e8f5d774a9745bbae099e228e269e8f10",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00249.eml",
+  "kind": "hard_ham",
+  "sha256": "82bcaf3862372d7f9e9a151d2f55f7960e899574f232972638fbb5def8dd0dea",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "hard_ham/00250.eml",
+  "kind": "hard_ham",
+  "sha256": "14066c5e756921fc50d60425c2a094eb036631c939ba50607ccdb13bdf122e69",
+  "from": "https://spamassassin.apache.org/old/publiccorpus/20030228_hard_ham.tar.bz2",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-comment-notification-content.html",
+  "kind": "templates",
+  "sha256": "4a832530943de4c055cb3f48e535ec6ba92032badc9d36d26354131e60d619a5",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-dunning-content.html",
+  "kind": "templates",
+  "sha256": "48eeeda4b6d341d569097ae5efc03dd9f04c66b49a9fae51cdcbb7ccc9bf45ec",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-example-content.html",
+  "kind": "templates",
+  "sha256": "594b4cc2b9a391c06a246c907c444452e6262a148f61c42f6501bcfd627322cf",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-dunning-content.html",
+  "kind": "templates",
+  "sha256": "67b0dddaaa73c07b1304cd7df7aeb333ed6f9c2bc93b9b6de49bd8daf2cfa204",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-example-content.html",
+  "kind": "templates",
+  "sha256": "45d207b2a4192c5e02c0f2795aaa0dd7426eb0becffec4fa976ce950abd48ba7",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-invoice-content.html",
+  "kind": "templates",
+  "sha256": "d15b43bf2f952fe2b4744dad82a801eba7d92914b47675ac2425786ad30db658",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-password-reset-content.html",
+  "kind": "templates",
+  "sha256": "1eef5af3793dc091c393d56e0aa5dcfa5b08427bc0b8c45d41ac38d16ef822dc",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-password-reset-help-content.html",
+  "kind": "templates",
+  "sha256": "c2d4b9787f87d8f43491c193621b51a10de8786f654a23d4caca6e264f71d318",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-receipt-content.html",
+  "kind": "templates",
+  "sha256": "2cd608cf1e8b4ee8fbeb320c0c63e64fe7c28f644e134de8223f8c8950414cee",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-trial-expired-content.html",
+  "kind": "templates",
+  "sha256": "195ec79662c89227d4eacddb431ddedb40dd64199e02e220146392fd3b787423",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-trial-expiring-content.html",
+  "kind": "templates",
+  "sha256": "f7d5422bffddcd84671a9c9e2e2d6401807972c10954e4fc9ab3a04bdade4d60",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-user-invitation-content.html",
+  "kind": "templates",
+  "sha256": "3b7cdee61fc672773f257a18d4e375753175489abcb6863f9c606bfa9a076ce8",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-full-welcome-content.html",
+  "kind": "templates",
+  "sha256": "3eeec032009bac2eb7a4e5d71cfa2126be1bfb0c2fa2557d043ab036f71e65f0",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-invoice-content.html",
+  "kind": "templates",
+  "sha256": "06a7ec4fd5f5cf12e0ee0a94634945b6961751f3924f7e7a3676ce9dd20d32a0",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-password-reset-content.html",
+  "kind": "templates",
+  "sha256": "07b63a08544e152690464e4ebe37f44b31b7a39c3de010052eea9f8968970a17",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-password-reset-help-content.html",
+  "kind": "templates",
+  "sha256": "873f9d89651fee2c54b7388407526b23ce5a85ea98a8d57561a02f95c6ebe14f",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-receipt-content.html",
+  "kind": "templates",
+  "sha256": "f6372bf25bb3aa981bb53745efd69fd95d50d3e4d0833fff9e2c2c473c83d48c",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-trial-expiring-content.html",
+  "kind": "templates",
+  "sha256": "adcc6e616a4a2bfcc1059f8c979014d37c0df2da0fc843d3ddce26535448b0e4",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-user-invitation-content.html",
+  "kind": "templates",
+  "sha256": "76974a77179541f0f39c92810fefa07668f264038ea3337e6fd78bac77644061",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-basic-welcome-content.html",
+  "kind": "templates",
+  "sha256": "bd7dee1608c2e2ae179d86f7a1d80356f21a9a7a805b607757a46712365331a7",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-comment-notification-content.html",
+  "kind": "templates",
+  "sha256": "7890d484d06e4a272c4a12a87d4bcc0a65b00e61de62f6540d5b28b9b59db554",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-dunning-content.html",
+  "kind": "templates",
+  "sha256": "5e4688e0d0fd5478e2537611cd1f71035dcea1ca44271f565c1205d73d3f0c59",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-example-content.html",
+  "kind": "templates",
+  "sha256": "a141d0ffe92fa59278b17e02b5b428b550a712af0de2d5a7ec61a69898e2c66e",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-invoice-content.html",
+  "kind": "templates",
+  "sha256": "e4ad76d392c6e253521cc6baf2c93dd2313f9196a70233f5204aadd81df98c9d",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-password-reset-content.html",
+  "kind": "templates",
+  "sha256": "f180a74cb127d13dba112d4aa6467a6bf001790cdf69acc866f3e6db213fabe1",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-receipt-content.html",
+  "kind": "templates",
+  "sha256": "c29e893fc3fe1544212504279c7c98f9f6051c225474ed97cb96b5492db6b821",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-trial-expired-content.html",
+  "kind": "templates",
+  "sha256": "b49c73e52764b0e158ae1d243acc88da9d9e287103aa853f43838445f5765ca2",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-trial-expiring-content.html",
+  "kind": "templates",
+  "sha256": "530d6f70b7cc72d9dcc3c51057c4d45ee32ce7ab6c591fa17c97c441254dca0f",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-user-invitation-content.html",
+  "kind": "templates",
+  "sha256": "de5a0f67f54f0c0bfe51d867356b092eff9a2944423247d79cbf65da041a2fd4",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/ActiveCampaign-templates-inlined-plain-welcome-content.html",
+  "kind": "templates",
+  "sha256": "e20dee851724fe73f43c4c6c091fb85730402f66787695dda14d2e96a7d50d79",
+  "from": "https://codeload.github.com/ActiveCampaign/postmark-templates/tar.gz/fa73527acb4eb59cf673a54572d213e908f1515c",
+  "half": "tune"
+ },
+ {
+  "file": "templates/konsav-explorational.html",
+  "kind": "templates",
+  "sha256": "4788310d8223743697ad5d3f6697b5623fcd070b65f5acf9f3195f4243a51c26",
+  "from": "https://codeload.github.com/konsav/email-templates/tar.gz/f0a29dae21533af2c4737ffcb01863fc8c038046",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/konsav-general.html",
+  "kind": "templates",
+  "sha256": "493605122ad2806bfe057cc40828104c4c303a8096d38091a6604c311a343a2b",
+  "from": "https://codeload.github.com/konsav/email-templates/tar.gz/f0a29dae21533af2c4737ffcb01863fc8c038046",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/konsav-promotional.html",
+  "kind": "templates",
+  "sha256": "41d2303463e7f06e570d2179c93c2187ab3b633f8651234bf5db483742ff3592",
+  "from": "https://codeload.github.com/konsav/email-templates/tar.gz/f0a29dae21533af2c4737ffcb01863fc8c038046",
+  "half": "tune"
+ },
+ {
+  "file": "templates/leemunroe-email-inlined.html",
+  "kind": "templates",
+  "sha256": "ad7e5a8733ff609e034186ce985c83814ab9d17d6601862645e2eb40a74f958c",
+  "from": "https://codeload.github.com/leemunroe/responsive-html-email-template/tar.gz/60b5b6ddf9600e4b7d7e1ef60e5a3a8f1e56e186",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-modular-template-patterns-modular-template-patterns.html",
+  "kind": "templates",
+  "sha256": "154a45287aebf4f3f2e1936efe19b37191e91e67f3e811f44a45b844ee54c0a0",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-responsive-templates-base_boxed_basic_2column_query.html",
+  "kind": "templates",
+  "sha256": "06ede45490b3986dd3e3c22382ae778277f5a1ae2462722b71842f7541154bce",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-responsive-templates-base_boxed_basic_body_image_query.html",
+  "kind": "templates",
+  "sha256": "c82440833078b1964b8d10b7b7e17c8f4dfd2a97d468ce3e67fe345eb9d1ee30",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-responsive-templates-base_boxed_basic_query.html",
+  "kind": "templates",
+  "sha256": "5af64038a9a4db2e5fd6fe776cbe8d65171d8c89a21b8cae893a675f3eb59276",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-responsive-templates-base_boxed_body_image_2column_query.html",
+  "kind": "templates",
+  "sha256": "cf6783c48e5a474e5e2e57a884f5f3ea6516d4a74098aff1b27961b7bc9f8989",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-2col-1-2-leftsidebar.html",
+  "kind": "templates",
+  "sha256": "94556a3f884922b5781b3945c05354b664036c79fe08abe597ecf2a8bf3287ea",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-2col-1-2-rightsidebar.html",
+  "kind": "templates",
+  "sha256": "efab037862f89eed72b81e9ff426d8b5d130ff838aaba4713eaf3863720d2733",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-2col-1-2.html",
+  "kind": "templates",
+  "sha256": "8ec36f0572735405ac6332765895f580c87d96b1ec6d2d97e514379fa4d8d634",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-2col-2-1.html",
+  "kind": "templates",
+  "sha256": "5f77d059cc406e81336013be412db9f2b22929b0220fc96a05fee32e79a087d8",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-2col-basic2column.html",
+  "kind": "templates",
+  "sha256": "11f23fc12a33d3466ae12c364f09f5441b582fcef643aa9f70f99d489db751e9",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-1-3-asym.html",
+  "kind": "templates",
+  "sha256": "d780ecbae8ffd2883502b636722e1d8e8213bb386267ebf8296300ac1b79fba4",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-1-3-leftsidebar.html",
+  "kind": "templates",
+  "sha256": "4b2ce456705f2df61bbd1e861621f9ee6fa90e6242d26f27d26fae03ab2ebf4b",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-1-3-rightsidebar.html",
+  "kind": "templates",
+  "sha256": "75bd9894baf1ef664ec467cc761527912d265a8254bc2dc171c2504a249fb95c",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-1-3.html",
+  "kind": "templates",
+  "sha256": "3c7c264e476bd2251a228c417b23391e30987704f6cbab4793feddf90fe4478d",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-3-1.html",
+  "kind": "templates",
+  "sha256": "b7de03fa9e94f2bc76056765c401ed82fd70996e4f843f1089e12c821a4ab2b7",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-basic3column-asym.html",
+  "kind": "templates",
+  "sha256": "b2a52b46b1610fdcf7dcd21770503c17b51c2076af33cd00a645af32a6757183",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-3col-basic3column.html",
+  "kind": "templates",
+  "sha256": "9e847780e1abcb10e8134f57ba178af71e6906ffdc30e910b2db899670f5a6dc",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-fancy-1-3-2.html",
+  "kind": "templates",
+  "sha256": "ffe29523e5966a42454c2d0a6fe822ffa5b9b52ad74c20a73526656699a59e2e",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-fancy-1-50-25-25.html",
+  "kind": "templates",
+  "sha256": "654fba3b44cdc59b5ca74108c7f010b93d8775ef0d8e2215327b7697ef9d30d5",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-fancy-2-1-3-leftsidebar.html",
+  "kind": "templates",
+  "sha256": "df37b1ed8111850d17af2c2fc05ab07f87c77c325803de0a323251e9fe9ad88d",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-fancy-50-25-25-1.html",
+  "kind": "templates",
+  "sha256": "ad7a67701e06397dec893fa82f955fab98e9b4fdf2d6fc3fa4f9405a39a02ee1",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-fancy-50-25-25.html",
+  "kind": "templates",
+  "sha256": "c0e4c4e838bffac60c177121081f3bd304b2990fadb4aac6e641b2115d7a25a2",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-gallery-1-4-1.html",
+  "kind": "templates",
+  "sha256": "a927e2f81d90b4433973d0d9b6c6992e53e7c6a4110e3896e4d8d23401c31ebf",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-gallery-1-4-2.html",
+  "kind": "templates",
+  "sha256": "cc93cad9638bd5bb3823323efc7e8255738f0a049de051d8c918de624e1f8868",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-gallery-basicgallery.html",
+  "kind": "templates",
+  "sha256": "fed1dc00b683193eb498d2deee4fe9fe5467ab1ca75f1d2da73d897171b6f55a",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-mobile-basicmobile.html",
+  "kind": "templates",
+  "sha256": "0624f088cc3c8ce5684a85fec745f937b8fcd341dba288e80768b1fc5dce94ce",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-simple-leftsidebar.html",
+  "kind": "templates",
+  "sha256": "772f602613d7f1410e673fefd1e0308820fd8321b399b019c2b074a2f4132c98",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-simple-letterhead-leftlogo.html",
+  "kind": "templates",
+  "sha256": "44a988b3328a70cc01b482d49de8ddfc8bc6410fcffa1ee7a504ca06ad16b88d",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/mailchimp-templates-simple-rightsidebar.html",
+  "kind": "templates",
+  "sha256": "11f5d047be93fb71294d68b6e9665753f6fd78919727ae8cd6ce65ecafb702df",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "tune"
+ },
+ {
+  "file": "templates/mailchimp-templates-transactional_basic.html",
+  "kind": "templates",
+  "sha256": "ceb035cd5ddd0cd06e3c1a1b3e35ce499edebe4480de0bc6275cd89d0f03ae7f",
+  "from": "https://codeload.github.com/mailchimp/email-blueprints/tar.gz/4d4daa85a8107baf128b88dd3baaf16137befb8e",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-airmail-invoice.html",
+  "kind": "templates",
+  "sha256": "ed472ef0be1605f71248c4a32b128383168c56d13147f11266cbccae24dcbed1",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-airmail-progress.html",
+  "kind": "templates",
+  "sha256": "de3636e76a436c70adb3a690cb30adeba7cdb0abb876101ef7d60977d6049d08",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-airmail-reignite.html",
+  "kind": "templates",
+  "sha256": "621d0f954836fdd52b7f64a038cf632e1d476245995f323280993da707a3ad66",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-cerberus-fluid.html",
+  "kind": "templates",
+  "sha256": "439a81b22b94d381058f278c37d0c1bc3858ae90d1a02c83e35a91848aa6cfec",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-cleave-invoice.html",
+  "kind": "templates",
+  "sha256": "a57d3bf7f43d2fdc7265be7b24bbd15221a7af743530975debe8e58d367296e3",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-cleave-progress.html",
+  "kind": "templates",
+  "sha256": "a3f217ff6219a10c7d38a7fcd435da4ae6ad2ed7f8c7941b6d01ad4aa60baa9c",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-go-confirm.html",
+  "kind": "templates",
+  "sha256": "d508863978c4b9500de035c6150d38e17348f5be397fa3ebae998a8480a235db",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-go-ping.html",
+  "kind": "templates",
+  "sha256": "261cfde472a54bf61fbcc810d8edff6db41560924b935b59cd9082565fc1c020",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-go-upsell.html",
+  "kind": "templates",
+  "sha256": "0daffe6b8483871c9c149c1acdcb05cff13a5cee88b14c40b7aae99caa98fac1",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-goldstar-welcome.html",
+  "kind": "templates",
+  "sha256": "b82da701a667eaf468ec3d6562c34951b79d9943f012c5872ed64bb76baf6f76",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-mantra-welcome.html",
+  "kind": "templates",
+  "sha256": "ec64f3171bf3b9b25f291a53daf90f17e96bfc848f3aec42bd207a68640a4454",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-meow-coupon.html",
+  "kind": "templates",
+  "sha256": "2143a8ff28cbe08b4209efcf6d7f1c2a041d459d34ba5865af62cb14b47417aa",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-meow-digest-right.html",
+  "kind": "templates",
+  "sha256": "669d78848500ac53f8e867ad66486c2477c95f5506da9652498adef2c87b1dcf",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-meow-receipt.html",
+  "kind": "templates",
+  "sha256": "c0a401186dfab29d6e99870bde3bc13d963e5937f9d650aa94986fc4539a7ba0",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-meow-survey.html",
+  "kind": "templates",
+  "sha256": "0dd82476d45378b5240595cadf3661f0edba5b492d6d9d0fcfa7a65cfbaef33d",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-narrative-confirm.html",
+  "kind": "templates",
+  "sha256": "2de6ee8f49308ceffe655121b8480392794c46a8fb411a8bf62d9f69411aed68",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-narrative-invite.html",
+  "kind": "templates",
+  "sha256": "bad426d356a293f3a1942152a98f1b765a31936a8b5fd889fcc56d028431ba78",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-narrative-reignite.html",
+  "kind": "templates",
+  "sha256": "ac749d479b8df55d501b3a5dd0d5b606acbb86c7428a859803e8bf7439494cc4",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-neopolitan-invite.html",
+  "kind": "templates",
+  "sha256": "5ffb13dd5a6a5ab747a6a731cf05b40106a70eca5a873a1f4805d4d4eda2f723",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-oxygen-invoice.html",
+  "kind": "templates",
+  "sha256": "87eaabe2ad7e1888925a96d2d47fe090cc9462280161a55b46f966a503906c47",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-skyline-confirm.html",
+  "kind": "templates",
+  "sha256": "4b8cf56df7a33445e3bac6c9f5386a647ddf1e7e0791b447c1a6f4e20d1d8a6a",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-skyline-invoice.html",
+  "kind": "templates",
+  "sha256": "a4f1e492deae1ce9b2f7794fd1f2fda63b539c34f9cd4438868ecfac28c681a9",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-skyline-reignite.html",
+  "kind": "templates",
+  "sha256": "c416ca94f5b8c73e293b2c6ce7956667635c2e66d7fa7333a8806c8792608f86",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ },
+ {
+  "file": "templates/sendwithus-templates-sunday-ping.html",
+  "kind": "templates",
+  "sha256": "45cea872fb2002c51a7e06a20241b2d792b8d7a1dcb366c67368cd8a248be9dd",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-sunday-reignite.html",
+  "kind": "templates",
+  "sha256": "45e20ea38f5a12181176ab9e5fb3938f6d15b565699968b215d3c5ee58db2665",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-sunday-survey.html",
+  "kind": "templates",
+  "sha256": "5e814023591d10c66c4465ded71031a6c507d10f5e6d07d33d1e830424fce963",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-zen-flat-confirm.html",
+  "kind": "templates",
+  "sha256": "21a050629e387ec00930f4437a0d6b2149b5b444606a79b3d85be237587ab438",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-zen-flat-ping.html",
+  "kind": "templates",
+  "sha256": "2e6c760d28cc8a188b96e0ecdb444e4b30d1056bb9cee0c2287918d500040368",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-zen-flat-survey.html",
+  "kind": "templates",
+  "sha256": "5a867c9948691d03f240145ea864a6a7f5a71d7d0ecf1a8150500eb5232ef37f",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "tune"
+ },
+ {
+  "file": "templates/sendwithus-templates-zen-flat-welcome.html",
+  "kind": "templates",
+  "sha256": "8e8badc05e151a3925a46fb327fde684695de900220bcd920bf1ec7fc91fef24",
+  "from": "https://codeload.github.com/sendwithus/templates/tar.gz/f555e49038ed9ac05a39bf7048a73616f69680ac",
+  "half": "held-out"
+ }
+]

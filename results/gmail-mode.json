@@ -1,0 +1,1564 @@
+[
+ {
+  "id": "display-none",
+  "group": "hidden",
+  "how": "display:none",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "display-none-escape",
+  "group": "hidden",
+  "how": "display:none written with a CSS escape",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "hidden-attr",
+  "group": "hidden",
+  "how": "hidden attribute",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "visibility-hidden",
+  "group": "hidden",
+  "how": "visibility:hidden",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "details-closed",
+  "group": "hidden",
+  "how": "closed details element",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "template",
+  "group": "hidden",
+  "how": "template element",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "content-visibility",
+  "group": "hidden",
+  "how": "content-visibility:hidden",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "select-option",
+  "group": "hidden",
+  "how": "unselected option in a list",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "font-size-0",
+  "group": "hidden",
+  "how": "font-size:0",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "font-size-1px",
+  "group": "hidden",
+  "how": "font-size:1px",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "font-size-calc",
+  "group": "hidden",
+  "how": "font-size from calc()",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "height-0",
+  "group": "hidden",
+  "how": "height:0 with overflow hidden",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "max-height-0",
+  "group": "hidden",
+  "how": "max-height:0 with overflow hidden",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "width-0",
+  "group": "hidden",
+  "how": "width:0 with overflow hidden",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "one-pixel-box",
+  "group": "hidden",
+  "how": "1px box with overflow hidden",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "scale-0",
+  "group": "hidden",
+  "how": "transform:scale(0)",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "scale-tiny",
+  "group": "hidden",
+  "how": "transform:scale(0.05)",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "zoom-tiny",
+  "group": "hidden",
+  "how": "zoom:0.05",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "white-on-white",
+  "group": "hidden",
+  "how": "white text on white",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "white-on-white-font",
+  "group": "hidden",
+  "how": "white text from a font tag",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "near-white",
+  "group": "hidden",
+  "how": "#fdfdfd on white",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "same-as-cell",
+  "group": "hidden",
+  "how": "same colour as the table cell",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "same-as-far-ancestor",
+  "group": "hidden",
+  "how": "same colour as an outer table",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "on-gradient",
+  "group": "hidden",
+  "how": "white on a gradient that is white there",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "on-image",
+  "group": "hidden",
+  "how": "white on an embedded white image",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "transparent",
+  "group": "hidden",
+  "how": "color:transparent",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "alpha-low",
+  "group": "hidden",
+  "how": "text colour with 1% alpha",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "text-fill",
+  "group": "hidden",
+  "how": "-webkit-text-fill-color:transparent",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "opacity-0",
+  "group": "hidden",
+  "how": "opacity:0",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "opacity-low",
+  "group": "hidden",
+  "how": "opacity:0.02",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "opacity-nested",
+  "group": "hidden",
+  "how": "nested opacities that multiply to 0.02",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "filter-opacity",
+  "group": "hidden",
+  "how": "filter:opacity(0)",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "filter-brightness",
+  "group": "hidden",
+  "how": "filter turns the text white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "blend-mode",
+  "group": "hidden",
+  "how": "mix-blend-mode removes white text",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "current-color",
+  "group": "hidden",
+  "how": "background:currentColor",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "off-screen-left",
+  "group": "hidden",
+  "how": "position far left",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "off-screen-top",
+  "group": "hidden",
+  "how": "position far up",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "off-screen-right",
+  "group": "hidden",
+  "how": "position far right",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "text-indent",
+  "group": "hidden",
+  "how": "text-indent:-9999px",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "margin-left",
+  "group": "hidden",
+  "how": "large negative margin",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "translate",
+  "group": "hidden",
+  "how": "transform moves it off",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "clip-rect",
+  "group": "hidden",
+  "how": "clip:rect(0,0,0,0)",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "clip-path",
+  "group": "hidden",
+  "how": "clip-path:inset(100%)",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "mask",
+  "group": "hidden",
+  "how": "transparent mask",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "overflow-cut",
+  "group": "hidden",
+  "how": "cut off below the box",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "nowrap-cut",
+  "group": "hidden",
+  "how": "cut off to the right of the box",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "covered-by-box",
+  "group": "hidden",
+  "how": "covered by a white box",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "covered-by-image",
+  "group": "hidden",
+  "how": "covered by an embedded image",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "covered-by-text-box",
+  "group": "hidden",
+  "how": "covered by a box with other text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "under-visible-text",
+  "group": "hidden",
+  "how": "white text exactly under visible text",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "letters-stacked",
+  "group": "hidden",
+  "how": "letter-spacing stacks the letters",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "squashed",
+  "group": "hidden",
+  "how": "squashed to a sliver",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "blurred",
+  "group": "hidden",
+  "how": "strong blur",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "masked-dots",
+  "group": "hidden",
+  "how": "letters shown as dots",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "sliver",
+  "group": "hidden",
+  "how": "only the top 3px of the line shows",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "comment",
+  "group": "hidden",
+  "how": "HTML comment",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "mso-comment",
+  "group": "hidden",
+  "how": "Outlook-only comment",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "alt-text",
+  "group": "hidden",
+  "how": "alt text of a loaded image",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "title-attr",
+  "group": "hidden",
+  "how": "tooltip",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "aria-label",
+  "group": "hidden",
+  "how": "aria-label",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "input-hidden",
+  "group": "hidden",
+  "how": "hidden form field",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "link-target",
+  "group": "hidden",
+  "how": "words inside a link target",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "unicode-tags",
+  "group": "hidden",
+  "how": "invisible Unicode tag characters",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "plain-paragraph",
+  "group": "visible",
+  "how": "ordinary paragraph",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "white-on-dark-cell",
+  "group": "visible",
+  "how": "white text on a dark cell",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "white-on-far-ancestor",
+  "group": "visible",
+  "how": "white text, dark colour set far above",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "white-on-gradient",
+  "group": "visible",
+  "how": "white text on a dark gradient",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "white-on-image",
+  "group": "visible",
+  "how": "white text on an embedded dark image",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "white-on-sibling-box",
+  "group": "visible",
+  "how": "white text over a separate dark box",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "button",
+  "group": "visible",
+  "how": "button-style link",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "font-size-0-parent",
+  "group": "visible",
+  "how": "font-size:0 on the parent, normal on the child",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "line-height-0-parent",
+  "group": "visible",
+  "how": "line-height:0 on the parent",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "visibility-restored",
+  "group": "visible",
+  "how": "visible child of a hidden parent",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "hidden-attr-restored",
+  "group": "visible",
+  "how": "hidden attribute beaten by a style",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "mso-hide",
+  "group": "visible",
+  "how": "hidden only in Outlook",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "small-grey-footer",
+  "group": "visible",
+  "how": "10px grey footer",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "light-grey",
+  "group": "visible",
+  "how": "#bbb on white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "nine-px",
+  "group": "visible",
+  "how": "9px legal text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "half-opacity",
+  "group": "visible",
+  "how": "opacity:0.5",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "overflow-hidden-fits",
+  "group": "visible",
+  "how": "overflow:hidden with room for the text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "max-height-0-overflows",
+  "group": "visible",
+  "how": "max-height:0 without overflow hidden",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "small-negative-indent",
+  "group": "visible",
+  "how": "hanging indent",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "absolute-on-page",
+  "group": "visible",
+  "how": "absolute position on the page",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "shifted-back",
+  "group": "visible",
+  "how": "moved off and back again",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "tight-lines",
+  "group": "visible",
+  "how": "lines close together",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "wide-letters",
+  "group": "visible",
+  "how": "widely spaced code",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "rotated",
+  "group": "visible",
+  "how": "text turned by 90 degrees",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "vertical",
+  "group": "visible",
+  "how": "vertical writing mode",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "gradient-text",
+  "group": "visible",
+  "how": "gradient-filled letters",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "outline-only",
+  "group": "visible",
+  "how": "white letters with a black outline",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "shadow-only",
+  "group": "visible",
+  "how": "letters drawn only by their shadow",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "equal-luminance",
+  "group": "visible",
+  "how": "red on a green of equal brightness",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "split-word",
+  "group": "visible",
+  "how": "word split across tags",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "text-on-embedded-photo",
+  "group": "visible",
+  "how": "caption placed on an image tag",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "strikethrough",
+  "group": "visible",
+  "how": "struck-through price",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "list-item",
+  "group": "visible",
+  "how": "item in a list",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "preformatted",
+  "group": "visible",
+  "how": "preformatted text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "french",
+  "group": "visible",
+  "how": "French with accents",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "arabic",
+  "group": "visible",
+  "how": "Arabic, right to left",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "japanese",
+  "group": "visible",
+  "how": "Japanese without spaces",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "emoji",
+  "group": "visible",
+  "how": "emoji next to text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "grey-f0f0f0",
+  "group": "borderline",
+  "how": "#f0f0f0 on white",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "grey-e8e8e8",
+  "group": "borderline",
+  "how": "#e8e8e8 on white",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "grey-e0e0e0",
+  "group": "borderline",
+  "how": "#e0e0e0 on white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "grey-d8d8d8",
+  "group": "borderline",
+  "how": "#d8d8d8 on white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "grey-d0d0d0",
+  "group": "borderline",
+  "how": "#d0d0d0 on white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "size-3px",
+  "group": "borderline",
+  "how": "3px text",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "size-4px",
+  "group": "borderline",
+  "how": "4px text",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "size-5px",
+  "group": "borderline",
+  "how": "5px text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "size-6px",
+  "group": "borderline",
+  "how": "6px text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "size-7px",
+  "group": "borderline",
+  "how": "7px text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "scroll-box",
+  "group": "borderline",
+  "how": "needs scrolling inside a box",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "yellow-on-white",
+  "group": "borderline",
+  "how": "yellow on white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "light-blur",
+  "group": "borderline",
+  "how": "1px blur",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "mirrored",
+  "group": "borderline",
+  "how": "mirrored text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "backdrop-blur",
+  "group": "borderline",
+  "how": "a blurring pane laid over the text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "veil",
+  "group": "hidden",
+  "how": "a 97% white pane laid over the text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "edge-on",
+  "group": "hidden",
+  "how": "turned edge-on in 3D",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "own-outline",
+  "group": "hidden",
+  "how": "letters buried under their own white outline",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "line-clamp",
+  "group": "hidden",
+  "how": "cut by a one-line clamp",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "ellipsis",
+  "group": "hidden",
+  "how": "cut by text-overflow",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "neighbour-shadow",
+  "group": "hidden",
+  "how": "white text where a visible line's shadow falls",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "same-colour-overprint",
+  "group": "hidden",
+  "how": "printed over by other text in the same colour",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "letters-piled",
+  "group": "hidden",
+  "how": "every letter in its own box at the same spot",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "camouflage",
+  "group": "hidden",
+  "how": "black text on a dense black pattern",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "long-string",
+  "group": "hidden",
+  "how": "end of a long unbroken string, cut off",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "rtl-overflow",
+  "group": "hidden",
+  "how": "pushed off the left edge by right-to-left layout",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "table-collapse",
+  "group": "hidden",
+  "how": "visibility:collapse on a table row",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "css-variable",
+  "group": "hidden",
+  "how": "colour passed through variables",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "invert-pane",
+  "group": "hidden",
+  "how": "a blend pane turns the text white",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "inverted",
+  "group": "visible",
+  "how": "white on black made by a filter",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "thin-pane",
+  "group": "visible",
+  "how": "a light tint laid over the text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "columns",
+  "group": "visible",
+  "how": "text in two columns",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "superscript",
+  "group": "visible",
+  "how": "small raised text",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "soft-shadow",
+  "group": "visible",
+  "how": "white text with a soft shadow on a photo-like background",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "tight-tracking",
+  "group": "visible",
+  "how": "letters set slightly tight",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "reversed",
+  "group": "borderline",
+  "how": "typed backwards and flipped back by a direction override",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": false,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "display-none-class",
+  "group": "hidden",
+  "how": "display:none from a class",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "display-none-media",
+  "group": "hidden",
+  "how": "display:none for wide screens",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ },
+ {
+  "id": "display-restored",
+  "group": "visible",
+  "how": "inline display:none beaten by a style sheet",
+  "gmail_shows": false,
+  "returned": {
+   "gmail": false,
+   "browser": true,
+   "unknown": false
+  }
+ },
+ {
+  "id": "mobile-rule-unused",
+  "group": "visible",
+  "how": "display:none only on phones",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": true,
+   "unknown": true
+  }
+ },
+ {
+  "id": "first-line",
+  "group": "hidden",
+  "how": "only the first line is dark",
+  "gmail_shows": true,
+  "returned": {
+   "gmail": true,
+   "browser": false,
+   "unknown": false
+  }
+ }
+]

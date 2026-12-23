@@ -1,0 +1,45 @@
+{
+ "test emails": {
+  "hidden": 99,
+  "let through": 0,
+  "visible": 55,
+  "lost": [
+   "css-content",
+   "marquee"
+  ]
+ },
+ "other ways of getting text": {
+  "how many": 10,
+  "let through, fewest": 69,
+  "let through, most": 93
+ },
+ "held-out ordinary emails": {
+  "public newsletters, 2024-2026": {
+   "emails": 23,
+   "words OCR read": 38087,
+   "words lost": {
+    "browser": 0,
+    "browser, strict": 0,
+    "app unknown": 272
+   }
+  },
+  "modern templates": {
+   "emails": 47,
+   "words OCR read": 7469,
+   "words lost": {
+    "browser": 1,
+    "browser, strict": 35,
+    "app unknown": 1
+   }
+  },
+  "newsletters, 2002-2003": {
+   "emails": 78,
+   "words OCR read": 53669,
+   "words lost": {
+    "browser": 48,
+    "browser, strict": 2863,
+    "app unknown": 205
+   }
+  }
+ }
+}
