@@ -1,0 +1,14 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] transition-slow
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <transition-slow@plainsight.example.com>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"><style>.t{color:#000;trans=
+ition:color 600s}@starting-style{.t{color:#fff}}</style></head><body style=3D=
+"margin:16px;font-family:Arial,sans-serif;font-size:16px;background:#fff;colo=
+r:#111"><p>The review is on Wednesday, room VUMBUSAFE.</p><p class=3D"t">HIXB=
+USAFE</p><p>See you there.</p></body></html>

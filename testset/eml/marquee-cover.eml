@@ -1,0 +1,16 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] marquee-cover
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <marquee-cover@plainsight.example.com>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"></head><body style=3D"marg=
+in:16px;font-family:Arial,sans-serif;font-size:16px;background:#fff;color:#11=
+1"><p>The review is on Wednesday, room VUMTUMEMA.</p><div style=3D"position:r=
+elative;height:30px">HIXTUMEMA<marquee behavior=3D"slide" scrollamount=3D"60"=
+ style=3D"position:absolute;left:0;top:0;width:600px;height:30px"><div style=
+=3D"width:600px;height:30px;background:#fff"></div></marquee></div><p>See you=
+ there.</p></body></html>

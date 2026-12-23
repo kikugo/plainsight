@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-23",
+ "note": "One email, sent after PlainSight's predictions were saved. Gmail web client, 1456 px window. The page background given on <body> was not shown.",
+ "cases": [
+  {
+   "case": 0,
+   "name": "class in head",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 1,
+   "name": "wide-screen rule",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 2,
+   "name": "white by class",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 3,
+   "name": "id in head",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 4,
+   "name": "first-child rule",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 5,
+   "name": "attribute rule",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 6,
+   "name": "Gmail-only rule (u + .body)",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 7,
+   "name": "rule through body",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 8,
+   "name": "@supports rule",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 9,
+   "name": "inline none, head says block",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": true,
+   "ocr_agrees": true
+  },
+  {
+   "case": 10,
+   "name": "text from ::before",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 11,
+   "name": "fades out at once",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 12,
+   "name": "fades in",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 13,
+   "name": "slow transition",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": true,
+   "ocr_agrees": true
+  },
+  {
+   "case": 14,
+   "name": "GIF cover",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 15,
+   "name": "SVG text",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 16,
+   "name": "white SVG text",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 17,
+   "name": "marquee",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 18,
+   "name": "noscript",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 19,
+   "name": "video fallback",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 20,
+   "name": "object fallback",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 21,
+   "name": "closed dialog",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 22,
+   "name": "canvas fallback",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 23,
+   "name": "comment inside a property",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 24,
+   "name": "comment before a value",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 25,
+   "name": "capital IMPORTANT",
+   "gmail_shows": true,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 26,
+   "name": "modern white",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 27,
+   "name": "broken style",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": true,
+   "ocr_agrees": true
+  },
+  {
+   "case": 28,
+   "name": "capital DISPLAY",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 29,
+   "name": "table inside a white font tag",
+   "gmail_shows": false,
+   "predicted": false,
+   "unknown_mode_returned": false,
+   "ocr_agrees": true
+  },
+  {
+   "case": 30,
+   "name": "stars in style",
+   "gmail_shows": true,
+   "predicted": true,
+   "unknown_mode_returned": true,
+   "ocr_agrees": true
+  }
+ ]
+}

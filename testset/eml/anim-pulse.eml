@@ -1,0 +1,13 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] anim-pulse
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <anim-pulse@plainsight.example.com>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"><style>@keyframes k{from{o=
+pacity:1}to{opacity:.6}}</style></head><body style=3D"margin:16px;font-family=
+:Arial,sans-serif;font-size:16px;background:#fff;color:#111"><p style=3D"anim=
+ation:k 2s infinite alternate">VUMMADEFU</p></body></html>

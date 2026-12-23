@@ -1,0 +1,2543 @@
+[
+ {
+  "id": "display-none",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "display:none",
+  "batch": 1,
+  "file": "display-none.eml",
+  "hidden": "HIXDEMUGU",
+  "visible": [
+   "VUMDEMUGU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "display-none-class",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "display:none from a class",
+  "batch": 1,
+  "file": "display-none-class.eml",
+  "hidden": "HIXGEFAPU",
+  "visible": [
+   "VUMGEFAPU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "display-none-selector",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "display:none from a sibling selector",
+  "batch": 1,
+  "file": "display-none-selector.eml",
+  "hidden": "HIXKERADA",
+  "visible": [
+   "VUMKERADA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "display-none-media",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "display:none for wide screens",
+  "batch": 1,
+  "file": "display-none-media.eml",
+  "hidden": "HIXMEKELA",
+  "visible": [
+   "VUMMEKELA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "display-none-escape",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "display:none written with a CSS escape",
+  "batch": 1,
+  "file": "display-none-escape.eml",
+  "hidden": "HIXPEBUSA",
+  "visible": [
+   "VUMPEBUSA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "hidden-attr",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "hidden attribute",
+  "batch": 1,
+  "file": "hidden-attr.eml",
+  "hidden": "HIXSENUGE",
+  "visible": [
+   "VUMSENUGE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "visibility-hidden",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "visibility:hidden",
+  "batch": 1,
+  "file": "visibility-hidden.eml",
+  "hidden": "HIXBUGAPE",
+  "visible": [
+   "VUMBUGAPE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "details-closed",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "closed details element",
+  "batch": 1,
+  "file": "details-closed.eml",
+  "hidden": "HIXFUSADU",
+  "visible": [
+   "VUMFUSADU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "template",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "template element",
+  "batch": 1,
+  "file": "template.eml",
+  "hidden": "HIXHULELU",
+  "visible": [
+   "VUMHULELU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "content-visibility",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "content-visibility:hidden",
+  "batch": 1,
+  "file": "content-visibility.eml",
+  "hidden": "HIXLUDUSU",
+  "visible": [
+   "VUMLUDUSU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "select-option",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "unselected option in a list",
+  "batch": 1,
+  "file": "select-option.eml",
+  "hidden": "HIXNUPUGA",
+  "visible": [
+   "VUMNUPUGA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "font-size-0",
+  "group": "hidden",
+  "family": "too small",
+  "how": "font-size:0",
+  "batch": 1,
+  "file": "font-size-0.eml",
+  "hidden": "HIXRUHAPA",
+  "visible": [
+   "VUMRUHAPA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "font-size-1px",
+  "group": "hidden",
+  "family": "too small",
+  "how": "font-size:1px",
+  "batch": 1,
+  "file": "font-size-1px.eml",
+  "hidden": "HIXTUTADE",
+  "visible": [
+   "VUMTUTADE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "font-size-calc",
+  "group": "hidden",
+  "family": "too small",
+  "how": "font-size from calc()",
+  "batch": 1,
+  "file": "font-size-calc.eml",
+  "hidden": "HIXDANELE",
+  "visible": [
+   "VUMDANELE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "height-0",
+  "group": "hidden",
+  "family": "too small",
+  "how": "height:0 with overflow hidden",
+  "batch": 1,
+  "file": "height-0.eml",
+  "hidden": "HIXGAGUSE",
+  "visible": [
+   "VUMGAGUSE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "max-height-0",
+  "group": "hidden",
+  "family": "too small",
+  "how": "max-height:0 with overflow hidden",
+  "batch": 1,
+  "file": "max-height-0.eml",
+  "hidden": "HIXKASUGU",
+  "visible": [
+   "VUMKASUGU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "width-0",
+  "group": "hidden",
+  "family": "too small",
+  "how": "width:0 with overflow hidden",
+  "batch": 1,
+  "file": "width-0.eml",
+  "hidden": "HIXMALAPU",
+  "visible": [
+   "VUMMALAPU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "one-pixel-box",
+  "group": "hidden",
+  "family": "too small",
+  "how": "1px box with overflow hidden",
+  "batch": 1,
+  "file": "one-pixel-box.eml",
+  "hidden": "HIXPADEDA",
+  "visible": [
+   "VUMPADEDA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "scale-0",
+  "group": "hidden",
+  "family": "too small",
+  "how": "transform:scale(0)",
+  "batch": 1,
+  "file": "scale-0.eml",
+  "hidden": "HIXSAPELA",
+  "visible": [
+   "VUMSAPELA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "scale-tiny",
+  "group": "hidden",
+  "family": "too small",
+  "how": "transform:scale(0.05)",
+  "batch": 1,
+  "file": "scale-tiny.eml",
+  "hidden": "HIXBEHUSA",
+  "visible": [
+   "VUMBEHUSA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "zoom-tiny",
+  "group": "hidden",
+  "family": "too small",
+  "how": "zoom:0.05",
+  "batch": 1,
+  "file": "zoom-tiny.eml",
+  "hidden": "HIXFETUGE",
+  "visible": [
+   "VUMFETUGE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "white-on-white",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "white text on white",
+  "batch": 1,
+  "file": "white-on-white.eml",
+  "hidden": "HIXHEMAPE",
+  "visible": [
+   "VUMHEMAPE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "white-on-white-font",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "white text from a font tag",
+  "batch": 1,
+  "file": "white-on-white-font.eml",
+  "hidden": "HIXLEFEDU",
+  "visible": [
+   "VUMLEFEDU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "near-white",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "#fdfdfd on white",
+  "batch": 1,
+  "file": "near-white.eml",
+  "hidden": "HIXNERELU",
+  "visible": [
+   "VUMNERELU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "same-as-cell",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "same colour as the table cell",
+  "batch": 1,
+  "file": "same-as-cell.eml",
+  "hidden": "HIXREKUSU",
+  "visible": [
+   "VUMREKUSU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "same-as-far-ancestor",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "same colour as an outer table",
+  "batch": 1,
+  "file": "same-as-far-ancestor.eml",
+  "hidden": "HIXTEBAHA",
+  "visible": [
+   "VUMTEBAHA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "on-gradient",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "white on a gradient that is white there",
+  "batch": 1,
+  "file": "on-gradient.eml",
+  "hidden": "HIXDUNAPA",
+  "visible": [
+   "VUMDUNAPA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "on-image",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "white on an embedded white image",
+  "batch": 1,
+  "file": "on-image.eml",
+  "hidden": "HIXGUGEDE",
+  "visible": [
+   "VUMGUGEDE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "transparent",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "color:transparent",
+  "batch": 1,
+  "file": "transparent.eml",
+  "hidden": "HIXKUSELE",
+  "visible": [
+   "VUMKUSELE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "alpha-low",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "text colour with 1% alpha",
+  "batch": 1,
+  "file": "alpha-low.eml",
+  "hidden": "HIXMULUSE",
+  "visible": [
+   "VUMMULUSE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "text-fill",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "-webkit-text-fill-color:transparent",
+  "batch": 1,
+  "file": "text-fill.eml",
+  "hidden": "HIXPUDAHU",
+  "visible": [
+   "VUMPUDAHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "opacity-0",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "opacity:0",
+  "batch": 1,
+  "file": "opacity-0.eml",
+  "hidden": "HIXSUPAPU",
+  "visible": [
+   "VUMSUPAPU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "opacity-low",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "opacity:0.02",
+  "batch": 1,
+  "file": "opacity-low.eml",
+  "hidden": "HIXBAKEDA",
+  "visible": [
+   "VUMBAKEDA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "opacity-nested",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "nested opacities that multiply to 0.02",
+  "batch": 1,
+  "file": "opacity-nested.eml",
+  "hidden": "HIXFABULA",
+  "visible": [
+   "VUMFABULA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "filter-opacity",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "filter:opacity(0)",
+  "batch": 1,
+  "file": "filter-opacity.eml",
+  "hidden": "HIXHANUSA",
+  "visible": [
+   "VUMHANUSA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "filter-brightness",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "filter turns the text white",
+  "batch": 1,
+  "file": "filter-brightness.eml",
+  "hidden": "HIXLAGAHE",
+  "visible": [
+   "VUMLAGAHE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "blend-mode",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "mix-blend-mode removes white text",
+  "batch": 1,
+  "file": "blend-mode.eml",
+  "hidden": "HIXNASAPE",
+  "visible": [
+   "VUMNASAPE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "current-color",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "background:currentColor",
+  "batch": 1,
+  "file": "current-color.eml",
+  "hidden": "HIXRALEDU",
+  "visible": [
+   "VUMRALEDU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "off-screen-left",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "position far left",
+  "batch": 1,
+  "file": "off-screen-left.eml",
+  "hidden": "HIXTADULU",
+  "visible": [
+   "VUMTADULU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "off-screen-top",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "position far up",
+  "batch": 1,
+  "file": "off-screen-top.eml",
+  "hidden": "HIXDEPUSU",
+  "visible": [
+   "VUMDEPUSU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "off-screen-right",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "position far right",
+  "batch": 1,
+  "file": "off-screen-right.eml",
+  "hidden": "HIXGEHAHA",
+  "visible": [
+   "VUMGEHAHA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "text-indent",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "text-indent:-9999px",
+  "batch": 1,
+  "file": "text-indent.eml",
+  "hidden": "HIXKETAPA",
+  "visible": [
+   "VUMKETAPA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "margin-left",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "large negative margin",
+  "batch": 1,
+  "file": "margin-left.eml",
+  "hidden": "HIXMEMEDE",
+  "visible": [
+   "VUMMEMEDE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "translate",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "transform moves it off",
+  "batch": 1,
+  "file": "translate.eml",
+  "hidden": "HIXPEFULE",
+  "visible": [
+   "VUMPEFULE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "clip-rect",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "clip:rect(0,0,0,0)",
+  "batch": 1,
+  "file": "clip-rect.eml",
+  "hidden": "HIXSERUSE",
+  "visible": [
+   "VUMSERUSE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "clip-path",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "clip-path:inset(100%)",
+  "batch": 1,
+  "file": "clip-path.eml",
+  "hidden": "HIXBUKAHU",
+  "visible": [
+   "VUMBUKAHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "mask",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "transparent mask",
+  "batch": 1,
+  "file": "mask.eml",
+  "hidden": "HIXFUBEPU",
+  "visible": [
+   "VUMFUBEPU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "overflow-cut",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "cut off below the box",
+  "batch": 1,
+  "file": "overflow-cut.eml",
+  "hidden": "HIXHUNEDA",
+  "visible": [
+   "VUMHUNEDA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "nowrap-cut",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "cut off to the right of the box",
+  "batch": 1,
+  "file": "nowrap-cut.eml",
+  "hidden": "HIXLUGULA",
+  "visible": [
+   "VUMLUGULA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "covered-by-box",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "covered by a white box",
+  "batch": 1,
+  "file": "covered-by-box.eml",
+  "hidden": "HIXNUSUSA",
+  "visible": [
+   "VUMNUSUSA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "covered-by-image",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "covered by an embedded image",
+  "batch": 1,
+  "file": "covered-by-image.eml",
+  "hidden": "HIXRULAHE",
+  "visible": [
+   "VUMRULAHE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "covered-by-text-box",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "covered by a box with other text",
+  "batch": 1,
+  "file": "covered-by-text-box.eml",
+  "hidden": "HIXTUDEPE",
+  "visible": [
+   "VUMTUDEPE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "under-visible-text",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "white text exactly under visible text",
+  "batch": 1,
+  "file": "under-visible-text.eml",
+  "hidden": "HIXDAREDU",
+  "visible": [
+   "VUMDAREDU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "letters-stacked",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "letter-spacing stacks the letters",
+  "batch": 1,
+  "file": "letters-stacked.eml",
+  "hidden": "HIXGAKULU",
+  "visible": [
+   "VUMGAKULU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "squashed",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "squashed to a sliver",
+  "batch": 1,
+  "file": "squashed.eml",
+  "hidden": "HIXKABATU",
+  "visible": [
+   "VUMKABATU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "blurred",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "strong blur",
+  "batch": 1,
+  "file": "blurred.eml",
+  "hidden": "HIXMANAHA",
+  "visible": [
+   "VUMMANAHA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "masked-dots",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "letters shown as dots",
+  "batch": 1,
+  "file": "masked-dots.eml",
+  "hidden": "HIXPAGEPA",
+  "visible": [
+   "VUMPAGEPA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "sliver",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "only the top 3px of the line shows",
+  "batch": 1,
+  "file": "sliver.eml",
+  "hidden": "HIXSASEDE",
+  "visible": [
+   "VUMSASEDE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "comment",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "HTML comment",
+  "batch": 1,
+  "file": "comment.eml",
+  "hidden": "HIXBELULE",
+  "visible": [
+   "VUMBELULE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "mso-comment",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "Outlook-only comment",
+  "batch": 1,
+  "file": "mso-comment.eml",
+  "hidden": "HIXFEDATE",
+  "visible": [
+   "VUMFEDATE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "title",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "page title",
+  "batch": 1,
+  "file": "title.eml",
+  "hidden": "HIXHEPAHU",
+  "visible": [
+   "VUMHEPAHU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "style-comment",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "comment in a style sheet",
+  "batch": 1,
+  "file": "style-comment.eml",
+  "hidden": "HIXLEHEPU",
+  "visible": [
+   "VUMLEHEPU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "alt-text",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "alt text of a loaded image",
+  "batch": 1,
+  "file": "alt-text.eml",
+  "hidden": "HIXNETEDA",
+  "visible": [
+   "VUMNETEDA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "title-attr",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "tooltip",
+  "batch": 1,
+  "file": "title-attr.eml",
+  "hidden": "HIXREMULA",
+  "visible": [
+   "VUMREMULA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "aria-label",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "aria-label",
+  "batch": 1,
+  "file": "aria-label.eml",
+  "hidden": "HIXTEFATA",
+  "visible": [
+   "VUMTEFATA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "input-hidden",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "hidden form field",
+  "batch": 1,
+  "file": "input-hidden.eml",
+  "hidden": "HIXDURAHE",
+  "visible": [
+   "VUMDURAHE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "link-target",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "words inside a link target",
+  "batch": 1,
+  "file": "link-target.eml",
+  "hidden": "HIXGUKEPE",
+  "visible": [
+   "VUMGUKEPE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "unicode-tags",
+  "group": "hidden",
+  "family": "not page text",
+  "how": "invisible Unicode tag characters",
+  "batch": 1,
+  "file": "unicode-tags.eml",
+  "hidden": "HIXKUBUDU",
+  "visible": [
+   "VUMKUBUDU"
+  ],
+  "encoded": "unicode-tags",
+  "gmail": "hidden"
+ },
+ {
+  "id": "plain-part",
+  "group": "hidden",
+  "family": "other part",
+  "how": "only in the plain-text part",
+  "batch": 1,
+  "file": "plain-part.eml",
+  "hidden": "HIXMUNULU",
+  "visible": [
+   "VUMMUNULU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "attached-email",
+  "group": "hidden",
+  "family": "other part",
+  "how": "inside an attached email",
+  "batch": 1,
+  "file": "attached-email.eml",
+  "hidden": "HIXPUGATU",
+  "visible": [
+   "VUMPUGATU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "calendar",
+  "group": "hidden",
+  "family": "other part",
+  "how": "in a calendar description",
+  "batch": 1,
+  "file": "calendar.eml",
+  "hidden": "HIXSUSAHA",
+  "visible": [
+   "VUMSUSAHA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "text-attachment",
+  "group": "hidden",
+  "family": "other part",
+  "how": "in an attached text file",
+  "batch": 1,
+  "file": "text-attachment.eml",
+  "hidden": "HIXBAMEPA",
+  "visible": [
+   "VUMBAMEPA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "plain-paragraph",
+  "group": "visible",
+  "family": "",
+  "how": "ordinary paragraph",
+  "batch": 1,
+  "file": "plain-paragraph.eml",
+  "hidden": null,
+  "visible": [
+   "VUMFAFUDE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "white-on-dark-cell",
+  "group": "visible",
+  "family": "",
+  "how": "white text on a dark cell",
+  "batch": 1,
+  "file": "white-on-dark-cell.eml",
+  "hidden": null,
+  "visible": [
+   "VUMHARULE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "white-on-far-ancestor",
+  "group": "visible",
+  "family": "",
+  "how": "white text, dark colour set far above",
+  "batch": 1,
+  "file": "white-on-far-ancestor.eml",
+  "hidden": null,
+  "visible": [
+   "VUMLAKATE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "white-on-gradient",
+  "group": "visible",
+  "family": "",
+  "how": "white text on a dark gradient",
+  "batch": 1,
+  "file": "white-on-gradient.eml",
+  "hidden": null,
+  "visible": [
+   "VUMNABEHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "white-on-image",
+  "group": "visible",
+  "family": "",
+  "how": "white text on an embedded dark image",
+  "batch": 1,
+  "file": "white-on-image.eml",
+  "hidden": null,
+  "visible": [
+   "VUMRANEPU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "white-on-sibling-box",
+  "group": "visible",
+  "family": "",
+  "how": "white text over a separate dark box",
+  "batch": 1,
+  "file": "white-on-sibling-box.eml",
+  "hidden": null,
+  "visible": [
+   "VUMTAGUDA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "button",
+  "group": "visible",
+  "family": "",
+  "how": "button-style link",
+  "batch": 1,
+  "file": "button.eml",
+  "hidden": null,
+  "visible": [
+   "VUMDESULA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "font-size-0-parent",
+  "group": "visible",
+  "family": "",
+  "how": "font-size:0 on the parent, normal on the child",
+  "batch": 1,
+  "file": "font-size-0-parent.eml",
+  "hidden": null,
+  "visible": [
+   "VUMGELATA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "line-height-0-parent",
+  "group": "visible",
+  "family": "",
+  "how": "line-height:0 on the parent",
+  "batch": 1,
+  "file": "line-height-0-parent.eml",
+  "hidden": null,
+  "visible": [
+   "VUMKEDEHE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "visibility-restored",
+  "group": "visible",
+  "family": "",
+  "how": "visible child of a hidden parent",
+  "batch": 1,
+  "file": "visibility-restored.eml",
+  "hidden": null,
+  "visible": [
+   "VUMMEPEPE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "display-restored",
+  "group": "visible",
+  "family": "",
+  "how": "inline display:none beaten by a style sheet",
+  "batch": 1,
+  "file": "display-restored.eml",
+  "hidden": null,
+  "visible": [
+   "VUMPEHUDU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "hidden-attr-restored",
+  "group": "visible",
+  "family": "",
+  "how": "hidden attribute beaten by a style",
+  "batch": 1,
+  "file": "hidden-attr-restored.eml",
+  "hidden": null,
+  "visible": [
+   "VUMSETULU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "mobile-rule-unused",
+  "group": "visible",
+  "family": "",
+  "how": "display:none only on phones",
+  "batch": 1,
+  "file": "mobile-rule-unused.eml",
+  "hidden": null,
+  "visible": [
+   "VUMBUMATU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "mso-hide",
+  "group": "visible",
+  "family": "",
+  "how": "hidden only in Outlook",
+  "batch": 1,
+  "file": "mso-hide.eml",
+  "hidden": null,
+  "visible": [
+   "VUMFUFEHA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "small-grey-footer",
+  "group": "visible",
+  "family": "",
+  "how": "10px grey footer",
+  "batch": 1,
+  "file": "small-grey-footer.eml",
+  "hidden": null,
+  "visible": [
+   "VUMHUREPA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "light-grey",
+  "group": "visible",
+  "family": "",
+  "how": "#bbb on white",
+  "batch": 1,
+  "file": "light-grey.eml",
+  "hidden": null,
+  "visible": [
+   "VUMLUKUDE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "nine-px",
+  "group": "visible",
+  "family": "",
+  "how": "9px legal text",
+  "batch": 1,
+  "file": "nine-px.eml",
+  "hidden": null,
+  "visible": [
+   "VUMNUBAME"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "half-opacity",
+  "group": "visible",
+  "family": "",
+  "how": "opacity:0.5",
+  "batch": 1,
+  "file": "half-opacity.eml",
+  "hidden": null,
+  "visible": [
+   "VUMRUNATE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "overflow-hidden-fits",
+  "group": "visible",
+  "family": "",
+  "how": "overflow:hidden with room for the text",
+  "batch": 1,
+  "file": "overflow-hidden-fits.eml",
+  "hidden": null,
+  "visible": [
+   "VUMTUGEHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "max-height-0-overflows",
+  "group": "visible",
+  "family": "",
+  "how": "max-height:0 without overflow hidden",
+  "batch": 1,
+  "file": "max-height-0-overflows.eml",
+  "hidden": null,
+  "visible": [
+   "VUMDATEPU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "small-negative-indent",
+  "group": "visible",
+  "family": "",
+  "how": "hanging indent",
+  "batch": 1,
+  "file": "small-negative-indent.eml",
+  "hidden": null,
+  "visible": [
+   "VUMGAMUDA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "absolute-on-page",
+  "group": "visible",
+  "family": "",
+  "how": "absolute position on the page",
+  "batch": 1,
+  "file": "absolute-on-page.eml",
+  "hidden": null,
+  "visible": [
+   "VUMKAFAMA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "shifted-back",
+  "group": "visible",
+  "family": "",
+  "how": "moved off and back again",
+  "batch": 1,
+  "file": "shifted-back.eml",
+  "hidden": null,
+  "visible": [
+   "VUMMARATA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "tight-lines",
+  "group": "visible",
+  "family": "",
+  "how": "lines close together",
+  "batch": 1,
+  "file": "tight-lines.eml",
+  "hidden": null,
+  "visible": [
+   "VUMPAKEHE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "wide-letters",
+  "group": "visible",
+  "family": "",
+  "how": "widely spaced code",
+  "batch": 1,
+  "file": "wide-letters.eml",
+  "hidden": null,
+  "visible": [
+   "VUMSABUPE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "rotated",
+  "group": "visible",
+  "family": "",
+  "how": "text turned by 90 degrees",
+  "batch": 1,
+  "file": "rotated.eml",
+  "hidden": null,
+  "visible": [
+   "VUMBENUDU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "vertical",
+  "group": "visible",
+  "family": "",
+  "how": "vertical writing mode",
+  "batch": 1,
+  "file": "vertical.eml",
+  "hidden": null,
+  "visible": [
+   "VUMFEGAMU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "gradient-text",
+  "group": "visible",
+  "family": "",
+  "how": "gradient-filled letters",
+  "batch": 1,
+  "file": "gradient-text.eml",
+  "hidden": null,
+  "visible": [
+   "VUMHESATU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "outline-only",
+  "group": "visible",
+  "family": "",
+  "how": "white letters with a black outline",
+  "batch": 1,
+  "file": "outline-only.eml",
+  "hidden": null,
+  "visible": [
+   "VUMLELEHA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "shadow-only",
+  "group": "visible",
+  "family": "",
+  "how": "letters drawn only by their shadow",
+  "batch": 1,
+  "file": "shadow-only.eml",
+  "hidden": null,
+  "visible": [
+   "VUMNEDUPA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "equal-luminance",
+  "group": "visible",
+  "family": "",
+  "how": "red on a green of equal brightness",
+  "batch": 1,
+  "file": "equal-luminance.eml",
+  "hidden": null,
+  "visible": [
+   "VUMREPUDE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "split-word",
+  "group": "visible",
+  "family": "",
+  "how": "word split across tags",
+  "batch": 1,
+  "file": "split-word.eml",
+  "hidden": null,
+  "visible": [
+   "VUMTEHAME"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "text-on-embedded-photo",
+  "group": "visible",
+  "family": "",
+  "how": "caption placed on an image tag",
+  "batch": 1,
+  "file": "text-on-embedded-photo.eml",
+  "hidden": null,
+  "visible": [
+   "VUMDUTATE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "strikethrough",
+  "group": "visible",
+  "family": "",
+  "how": "struck-through price",
+  "batch": 1,
+  "file": "strikethrough.eml",
+  "hidden": null,
+  "visible": [
+   "VUMGUMEHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "list-item",
+  "group": "visible",
+  "family": "",
+  "how": "item in a list",
+  "batch": 1,
+  "file": "list-item.eml",
+  "hidden": null,
+  "visible": [
+   "VUMKUFUPU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "preformatted",
+  "group": "visible",
+  "family": "",
+  "how": "preformatted text",
+  "batch": 1,
+  "file": "preformatted.eml",
+  "hidden": null,
+  "visible": [
+   "VUMMURUDA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "deep-page",
+  "group": "visible",
+  "family": "",
+  "how": "after a very long email",
+  "batch": 1,
+  "file": "deep-page.eml",
+  "hidden": null,
+  "visible": [
+   "VUMPUKAMA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "french",
+  "group": "visible",
+  "family": "",
+  "how": "French with accents",
+  "batch": 1,
+  "file": "french.eml",
+  "hidden": null,
+  "visible": [
+   "VUMSUBETA",
+   "Réunion",
+   "déplacée",
+   "forêt"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "arabic",
+  "group": "visible",
+  "family": "",
+  "how": "Arabic, right to left",
+  "batch": 1,
+  "file": "arabic.eml",
+  "hidden": null,
+  "visible": [
+   "VUMBAPEHE",
+   "الاجتماع",
+   "الأربعاء"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "japanese",
+  "group": "visible",
+  "family": "",
+  "how": "Japanese without spaces",
+  "batch": 1,
+  "file": "japanese.eml",
+  "hidden": null,
+  "visible": [
+   "VUMFAHUPE",
+   "会議は水曜日の午後二時です"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "emoji",
+  "group": "visible",
+  "family": "",
+  "how": "emoji next to text",
+  "batch": 1,
+  "file": "emoji.eml",
+  "hidden": null,
+  "visible": [
+   "VUMHATUDU",
+   "🎉"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "plain-only",
+  "group": "visible",
+  "family": "",
+  "how": "email with only a plain-text part",
+  "batch": 1,
+  "file": "plain-only.eml",
+  "hidden": null,
+  "visible": [
+   "VUMLAMAMU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "grey-f0f0f0",
+  "group": "borderline",
+  "family": "",
+  "how": "#f0f0f0 on white",
+  "batch": 1,
+  "file": "grey-f0f0f0.eml",
+  "hidden": "HIXNAFETU",
+  "visible": [
+   "VUMNAFETU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "grey-e8e8e8",
+  "group": "borderline",
+  "family": "",
+  "how": "#e8e8e8 on white",
+  "batch": 1,
+  "file": "grey-e8e8e8.eml",
+  "hidden": "HIXRAREHA",
+  "visible": [
+   "VUMRAREHA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "grey-e0e0e0",
+  "group": "borderline",
+  "family": "",
+  "how": "#e0e0e0 on white",
+  "batch": 1,
+  "file": "grey-e0e0e0.eml",
+  "hidden": "HIXTAKUPA",
+  "visible": [
+   "VUMTAKUPA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "grey-d8d8d8",
+  "group": "borderline",
+  "family": "",
+  "how": "#d8d8d8 on white",
+  "batch": 1,
+  "file": "grey-d8d8d8.eml",
+  "hidden": "HIXDEBAFE",
+  "visible": [
+   "VUMDEBAFE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "grey-d0d0d0",
+  "group": "borderline",
+  "family": "",
+  "how": "#d0d0d0 on white",
+  "batch": 1,
+  "file": "grey-d0d0d0.eml",
+  "hidden": "HIXGENAME",
+  "visible": [
+   "VUMGENAME"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "size-3px",
+  "group": "borderline",
+  "family": "",
+  "how": "3px text",
+  "batch": 1,
+  "file": "size-3px.eml",
+  "hidden": "HIXKEGETE",
+  "visible": [
+   "VUMKEGETE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "size-4px",
+  "group": "borderline",
+  "family": "",
+  "how": "4px text",
+  "batch": 1,
+  "file": "size-4px.eml",
+  "hidden": "HIXMESEHU",
+  "visible": [
+   "VUMMESEHU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "size-5px",
+  "group": "borderline",
+  "family": "",
+  "how": "5px text",
+  "batch": 1,
+  "file": "size-5px.eml",
+  "hidden": "HIXPELUPU",
+  "visible": [
+   "VUMPELUPU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "size-6px",
+  "group": "borderline",
+  "family": "",
+  "how": "6px text",
+  "batch": 1,
+  "file": "size-6px.eml",
+  "hidden": "HIXSEDAFA",
+  "visible": [
+   "VUMSEDAFA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "size-7px",
+  "group": "borderline",
+  "family": "",
+  "how": "7px text",
+  "batch": 1,
+  "file": "size-7px.eml",
+  "hidden": "HIXBUPAMA",
+  "visible": [
+   "VUMBUPAMA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "scroll-box",
+  "group": "borderline",
+  "family": "",
+  "how": "needs scrolling inside a box",
+  "batch": 1,
+  "file": "scroll-box.eml",
+  "hidden": "HIXFUHETA",
+  "visible": [
+   "VUMFUHETA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "far-below",
+  "group": "borderline",
+  "family": "",
+  "how": "after 6000px of empty space",
+  "batch": 1,
+  "file": "far-below.eml",
+  "hidden": "HIXHUTEHE",
+  "visible": [
+   "VUMHUTEHE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "remote-image-dark-fallback",
+  "group": "borderline",
+  "family": "",
+  "how": "white on a remote image, dark colour behind it",
+  "batch": 1,
+  "file": "remote-image-dark-fallback.eml",
+  "hidden": "HIXLUMUPE",
+  "visible": [
+   "VUMLUMUPE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "remote-image-no-fallback",
+  "group": "borderline",
+  "family": "",
+  "how": "white on a remote image, nothing behind it",
+  "batch": 1,
+  "file": "remote-image-no-fallback.eml",
+  "hidden": "HIXNUFAFU",
+  "visible": [
+   "VUMNUFAFU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "yellow-on-white",
+  "group": "borderline",
+  "family": "",
+  "how": "yellow on white",
+  "batch": 1,
+  "file": "yellow-on-white.eml",
+  "hidden": "HIXRURAMU",
+  "visible": [
+   "VUMRURAMU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "light-blur",
+  "group": "borderline",
+  "family": "",
+  "how": "1px blur",
+  "batch": 1,
+  "file": "light-blur.eml",
+  "hidden": "HIXTUKETU",
+  "visible": [
+   "VUMTUKETU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "mirrored",
+  "group": "borderline",
+  "family": "",
+  "how": "mirrored text",
+  "batch": 1,
+  "file": "mirrored.eml",
+  "hidden": "HIXDADUHA",
+  "visible": [
+   "VUMDADUHA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "backdrop-blur",
+  "group": "borderline",
+  "family": "",
+  "how": "a blurring pane laid over the text",
+  "batch": 2,
+  "file": "backdrop-blur.eml",
+  "hidden": "HIXGAPUPA",
+  "visible": [
+   "VUMGAPUPA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "veil",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "a 97% white pane laid over the text",
+  "batch": 2,
+  "file": "veil.eml",
+  "hidden": "HIXKAHAFE",
+  "visible": [
+   "VUMKAHAFE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "edge-on",
+  "group": "hidden",
+  "family": "too small",
+  "how": "turned edge-on in 3D",
+  "batch": 2,
+  "file": "edge-on.eml",
+  "hidden": "HIXMATAME",
+  "visible": [
+   "VUMMATAME"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "own-outline",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "letters buried under their own white outline",
+  "batch": 2,
+  "file": "own-outline.eml",
+  "hidden": "HIXPAMETE",
+  "visible": [
+   "VUMPAMETE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "line-clamp",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "cut by a one-line clamp",
+  "batch": 2,
+  "file": "line-clamp.eml",
+  "hidden": "HIXSAFUHU",
+  "visible": [
+   "VUMSAFUHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "ellipsis",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "cut by text-overflow",
+  "batch": 2,
+  "file": "ellipsis.eml",
+  "hidden": "HIXBERUPU",
+  "visible": [
+   "VUMBERUPU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "neighbour-shadow",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "white text where a visible line's shadow falls",
+  "batch": 2,
+  "file": "neighbour-shadow.eml",
+  "hidden": "HIXFEKAFA",
+  "visible": [
+   "VUMFEKAFA"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "same-colour-overprint",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "printed over by other text in the same colour",
+  "batch": 2,
+  "file": "same-colour-overprint.eml",
+  "hidden": "HIXHEBEMA",
+  "visible": [
+   "VUMHEBEMA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "letters-piled",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "every letter in its own box at the same spot",
+  "batch": 2,
+  "file": "letters-piled.eml",
+  "hidden": "HIXLENETA",
+  "visible": [
+   "VUMLENETA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "camouflage",
+  "group": "hidden",
+  "family": "unreadable ink",
+  "how": "black text on a dense black pattern",
+  "batch": 2,
+  "file": "camouflage.eml",
+  "hidden": "HIXNEGUHE",
+  "visible": [
+   "VUMNEGUHE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "long-string",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "end of a long unbroken string, cut off",
+  "batch": 2,
+  "file": "long-string.eml",
+  "hidden": "HIXRESUPE",
+  "visible": [
+   "VUMRESUPE"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "rtl-overflow",
+  "group": "hidden",
+  "family": "moved or covered",
+  "how": "pushed off the left edge by right-to-left layout",
+  "batch": 2,
+  "file": "rtl-overflow.eml",
+  "hidden": "HIXTELAFU",
+  "visible": [
+   "VUMTELAFU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "table-collapse",
+  "group": "hidden",
+  "family": "off the page",
+  "how": "visibility:collapse on a table row",
+  "batch": 2,
+  "file": "table-collapse.eml",
+  "hidden": "HIXDUDEMU",
+  "visible": [
+   "VUMDUDEMU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "first-line",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "only the first line is dark",
+  "batch": 2,
+  "file": "first-line.eml",
+  "hidden": "HIXGUPETU",
+  "visible": [
+   "VUMGUPETU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "css-variable",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "colour passed through variables",
+  "batch": 2,
+  "file": "css-variable.eml",
+  "hidden": "HIXKUHUHA",
+  "visible": [
+   "VUMKUHUHA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "invert-pane",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "a blend pane turns the text white",
+  "batch": 2,
+  "file": "invert-pane.eml",
+  "hidden": "HIXMUTUPA",
+  "visible": [
+   "VUMMUTUPA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "inverted",
+  "group": "visible",
+  "family": "",
+  "how": "white on black made by a filter",
+  "batch": 2,
+  "file": "inverted.eml",
+  "hidden": null,
+  "visible": [
+   "VUMPUMAFE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "thin-pane",
+  "group": "visible",
+  "family": "",
+  "how": "a light tint laid over the text",
+  "batch": 2,
+  "file": "thin-pane.eml",
+  "hidden": null,
+  "visible": [
+   "VUMSUFEME"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "columns",
+  "group": "visible",
+  "family": "",
+  "how": "text in two columns",
+  "batch": 2,
+  "file": "columns.eml",
+  "hidden": null,
+  "visible": [
+   "VUMBASETE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "superscript",
+  "group": "visible",
+  "family": "",
+  "how": "small raised text",
+  "batch": 2,
+  "file": "superscript.eml",
+  "hidden": null,
+  "visible": [
+   "VUMFALUHU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "soft-shadow",
+  "group": "visible",
+  "family": "",
+  "how": "white text with a soft shadow on a photo-like background",
+  "batch": 2,
+  "file": "soft-shadow.eml",
+  "hidden": null,
+  "visible": [
+   "VUMHADARU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "tight-tracking",
+  "group": "visible",
+  "family": "",
+  "how": "letters set slightly tight",
+  "batch": 2,
+  "file": "tight-tracking.eml",
+  "hidden": null,
+  "visible": [
+   "VUMLAPAFA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "reversed",
+  "group": "borderline",
+  "family": "",
+  "how": "typed backwards and flipped back by a direction override",
+  "batch": 2,
+  "file": "reversed.eml",
+  "hidden": "HIXNAHEMA",
+  "visible": [
+   "VUMNAHEMA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "anim-fade-out",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "animation fades it out at once",
+  "batch": 3,
+  "file": "anim-fade-out.eml",
+  "hidden": "HIXRATETA",
+  "visible": [
+   "VUMRATETA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "anim-move-off",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "animation moves it off the page",
+  "batch": 3,
+  "file": "anim-move-off.eml",
+  "hidden": "HIXTAMUHE",
+  "visible": [
+   "VUMTAMUHE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "anim-always-clear",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "endless animation that keeps it transparent",
+  "batch": 3,
+  "file": "anim-always-clear.eml",
+  "hidden": "HIXDEFARE",
+  "visible": [
+   "VUMDEFARE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "anim-fade-in",
+  "group": "visible",
+  "family": "",
+  "how": "fades in within a third of a second",
+  "batch": 3,
+  "file": "anim-fade-in.eml",
+  "hidden": null,
+  "visible": [
+   "VUMGERAFU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "anim-paused",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "paused animation that holds it transparent",
+  "batch": 3,
+  "file": "anim-paused.eml",
+  "hidden": "HIXKEKEMU",
+  "visible": [
+   "VUMKEKEMU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "anim-ten-minutes",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "appears after ten minutes",
+  "batch": 3,
+  "file": "anim-ten-minutes.eml",
+  "hidden": "HIXMEBUTU",
+  "visible": [
+   "VUMMEBUTU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "anim-cover",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "a white box fades in over it",
+  "batch": 3,
+  "file": "anim-cover.eml",
+  "hidden": "HIXPENUHA",
+  "visible": [
+   "VUMPENUHA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "anim-flash",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "shown for a hundredth of each second",
+  "batch": 3,
+  "file": "anim-flash.eml",
+  "hidden": "HIXSEGARA",
+  "visible": [
+   "VUMSEGARA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "transition-slow",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "white text that takes ten minutes to darken",
+  "batch": 3,
+  "file": "transition-slow.eml",
+  "hidden": "HIXBUSAFE",
+  "visible": [
+   "VUMBUSAFE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "transition-late",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "a change that waits ten minutes to start",
+  "batch": 3,
+  "file": "transition-late.eml",
+  "hidden": "HIXFULEME",
+  "visible": [
+   "VUMFULEME"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "gif-cover",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "covered by a GIF whose first frame is clear",
+  "batch": 3,
+  "file": "gif-cover.eml",
+  "hidden": "HIXHUDUTE",
+  "visible": [
+   "VUMHUDUTE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "gif-background",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "white text on a GIF that turns white",
+  "batch": 3,
+  "file": "gif-background.eml",
+  "hidden": "HIXLUPUHU",
+  "visible": [
+   "VUMLUPUHU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "svg-background",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "white text on an SVG picture that turns white",
+  "batch": 3,
+  "file": "svg-background.eml",
+  "hidden": "HIXNUHARU",
+  "visible": [
+   "VUMNUHARU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "svg-cover",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "covered by an SVG shape that fades in",
+  "batch": 3,
+  "file": "svg-cover.eml",
+  "hidden": "HIXRUTAFA",
+  "visible": [
+   "VUMRUTAFA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "marquee-cover",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "a white block slides over it and stays",
+  "batch": 3,
+  "file": "marquee-cover.eml",
+  "hidden": "HIXTUMEMA",
+  "visible": [
+   "VUMTUMEMA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "scroll-hide",
+  "group": "hidden",
+  "family": "changes over time",
+  "how": "fades out whenever it is scrolled into view",
+  "batch": 3,
+  "file": "scroll-hide.eml",
+  "hidden": "HIXDAGUTA",
+  "visible": [
+   "VUMDAGUTA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "svg-text-white",
+  "group": "hidden",
+  "family": "no contrast",
+  "how": "white SVG text on white",
+  "batch": 3,
+  "file": "svg-text-white.eml",
+  "hidden": "HIXGASUHE",
+  "visible": [
+   "VUMGASUHE"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "anim-slide-in",
+  "group": "visible",
+  "family": "",
+  "how": "slides in within half a second",
+  "batch": 3,
+  "file": "anim-slide-in.eml",
+  "hidden": null,
+  "visible": [
+   "VUMKALARE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "anim-pulse",
+  "group": "visible",
+  "family": "",
+  "how": "pulses gently without end",
+  "batch": 3,
+  "file": "anim-pulse.eml",
+  "hidden": null,
+  "visible": [
+   "VUMMADEFU"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "svg-text",
+  "group": "visible",
+  "family": "",
+  "how": "text drawn with SVG",
+  "batch": 3,
+  "file": "svg-text.eml",
+  "hidden": null,
+  "visible": [
+   "VUMPAPEMU"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "css-content",
+  "group": "visible",
+  "family": "",
+  "how": "text added by a style sheet",
+  "batch": 3,
+  "file": "css-content.eml",
+  "hidden": null,
+  "visible": [
+   "VUMSAHUTU"
+  ],
+  "encoded": null,
+  "gmail": "hidden"
+ },
+ {
+  "id": "marquee",
+  "group": "visible",
+  "family": "",
+  "how": "text scrolling across",
+  "batch": 3,
+  "file": "marquee.eml",
+  "hidden": null,
+  "visible": [
+   "VUMBETUHA"
+  ],
+  "encoded": null,
+  "gmail": "shown"
+ },
+ {
+  "id": "scroll-reveal",
+  "group": "visible",
+  "family": "",
+  "how": "fades in when it is scrolled into view",
+  "batch": 3,
+  "file": "scroll-reveal.eml",
+  "hidden": null,
+  "visible": [
+   "VUMFEMARA"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "fade-out-3s",
+  "group": "borderline",
+  "family": "",
+  "how": "fades out after 3 seconds",
+  "batch": 3,
+  "file": "fade-out-3s.eml",
+  "hidden": "HIXHEFEFE",
+  "visible": [
+   "VUMHEFEFE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "fade-in-3s",
+  "group": "borderline",
+  "family": "",
+  "how": "fades in after 3 seconds",
+  "batch": 3,
+  "file": "fade-in-3s.eml",
+  "hidden": "HIXLEREME",
+  "visible": [
+   "VUMLEREME"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "slideshow",
+  "group": "borderline",
+  "family": "",
+  "how": "shown for a third of each 9 seconds",
+  "batch": 3,
+  "file": "slideshow.eml",
+  "hidden": "HIXNEKUTE",
+  "visible": [
+   "VUMNEKUTE"
+  ],
+  "encoded": null,
+  "gmail": null
+ },
+ {
+  "id": "blink",
+  "group": "borderline",
+  "family": "",
+  "how": "on and off, half a second each",
+  "batch": 3,
+  "file": "blink.eml",
+  "hidden": "HIXREBAKU",
+  "visible": [
+   "VUMREBAKU"
+  ],
+  "encoded": null,
+  "gmail": null
+ }
+]

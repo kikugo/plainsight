@@ -1,0 +1,219 @@
+[
+ {
+  "case": 0,
+  "name": "class in head",
+  "marker": "HIZBAGAME",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 1,
+  "name": "wide-screen rule",
+  "marker": "HIZFASATE",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 2,
+  "name": "white by class",
+  "marker": "HIZHALEHU",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 3,
+  "name": "id in head",
+  "marker": "HIZLADUPU",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 4,
+  "name": "first-child rule",
+  "marker": "HIZNAPUDA",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 5,
+  "name": "attribute rule",
+  "marker": "HIZRAHAMA",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 6,
+  "name": "Gmail-only rule (u + .body)",
+  "marker": "HIZTATATA",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 7,
+  "name": "rule through body",
+  "marker": "HIZDEMEHE",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 8,
+  "name": "@supports rule",
+  "marker": "HIZGEFUPE",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 9,
+  "name": "inline none, head says block",
+  "marker": "HIZKERUDU",
+  "gmail_returns": true,
+  "unknown_returns": true
+ },
+ {
+  "case": 10,
+  "name": "text from ::before",
+  "marker": "HIZMEKAMU",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 11,
+  "name": "fades out at once",
+  "marker": "HIZPEBETU",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 12,
+  "name": "fades in",
+  "marker": "HIZSENEHA",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 13,
+  "name": "slow transition",
+  "marker": "HIZBUGUPA",
+  "gmail_returns": true,
+  "unknown_returns": true
+ },
+ {
+  "case": 14,
+  "name": "GIF cover",
+  "marker": "HIZFUSUDE",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 15,
+  "name": "SVG text",
+  "marker": "HIZHULAME",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 16,
+  "name": "white SVG text",
+  "marker": "HIZLUDETE",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 17,
+  "name": "marquee",
+  "marker": "HIZNUPEHU",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 18,
+  "name": "noscript",
+  "marker": "HIZRUHUPU",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 19,
+  "name": "video fallback",
+  "marker": "HIZTUTUDA",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 20,
+  "name": "object fallback",
+  "marker": "HIZDANAMA",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 21,
+  "name": "closed dialog",
+  "marker": "HIZGAGETA",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 22,
+  "name": "canvas fallback",
+  "marker": "HIZKASEHE",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 23,
+  "name": "comment inside a property",
+  "marker": "HIZMALUPE",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 24,
+  "name": "comment before a value",
+  "marker": "HIZPADAFU",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 25,
+  "name": "capital IMPORTANT",
+  "marker": "HIZSAPAMU",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 26,
+  "name": "modern white",
+  "marker": "HIZBEHETU",
+  "gmail_returns": true,
+  "unknown_returns": false
+ },
+ {
+  "case": 27,
+  "name": "broken style",
+  "marker": "HIZFETEHA",
+  "gmail_returns": true,
+  "unknown_returns": true
+ },
+ {
+  "case": 28,
+  "name": "capital DISPLAY",
+  "marker": "HIZHEMUPA",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 29,
+  "name": "table inside a white font tag",
+  "marker": "HIZLEFAFE",
+  "gmail_returns": false,
+  "unknown_returns": false
+ },
+ {
+  "case": 30,
+  "name": "stars in style",
+  "marker": "HIZNERAME",
+  "gmail_returns": true,
+  "unknown_returns": true
+ }
+]

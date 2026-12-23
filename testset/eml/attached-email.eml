@@ -1,0 +1,32 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] attached-email
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <attached-email@plainsight.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_attached-email_0"
+
+--=_attached-email_0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"></head><body style=3D"marg=
+in:16px;font-family:Arial,sans-serif;font-size:16px;background:#fff;color:#11=
+1"><p>The review is on Wednesday, room VUMPUGATU.</p><p>See you there.</p></b=
+ody></html>
+
+--=_attached-email_0
+Content-Type: message/rfc822
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+Content-Disposition: attachment
+
+From: old@example.net
+Subject: Earlier note
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+HIXPUGATU
+
+--=_attached-email_0--

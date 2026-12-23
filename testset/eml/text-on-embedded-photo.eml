@@ -1,0 +1,16 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] text-on-embedded-photo
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <text-on-embedded-photo@plainsight.example.com>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"></head><body style=3D"marg=
+in:16px;font-family:Arial,sans-serif;font-size:16px;background:#fff;color:#11=
+1"><div style=3D"position:relative"><img src=3D"data:image/svg+xml,%3Csvg xml=
+ns=3D%27http://www.w3.org/2000/svg%27 width=3D%27600%27 height=3D%2780%27%3E%=
+3Crect width=3D%27600%27 height=3D%2780%27 fill=3D%27%23102a43%27/%3E%3C/svg%=
+3E" width=3D"600" height=3D"80"><div style=3D"position:absolute;left:10px;top=
+:20px;color:#fff">VUMDUTATE</div></div></body></html>

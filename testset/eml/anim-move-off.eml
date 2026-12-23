@@ -1,0 +1,14 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] anim-move-off
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <anim-move-off@plainsight.example.com>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"><style>@keyframes k{to{tra=
+nsform:translateX(-9999px)}}</style></head><body style=3D"margin:16px;font-fa=
+mily:Arial,sans-serif;font-size:16px;background:#fff;color:#111"><p>The revie=
+w is on Wednesday, room VUMTAMUHE.</p><p style=3D"animation:k .01s forwards">=
+HIXTAMUHE</p><p>See you there.</p></body></html>

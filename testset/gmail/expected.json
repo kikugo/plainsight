@@ -1,0 +1,1138 @@
+[
+ {
+  "email": 1,
+  "case": 0,
+  "id": "display-none",
+  "group": "hidden",
+  "marker": "HIXDEMUGU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 4,
+  "id": "display-none-escape",
+  "group": "hidden",
+  "marker": "HIXPEBUSA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 5,
+  "id": "hidden-attr",
+  "group": "hidden",
+  "marker": "HIXSENUGE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 6,
+  "id": "visibility-hidden",
+  "group": "hidden",
+  "marker": "HIXBUGAPE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 1,
+  "case": 7,
+  "id": "details-closed",
+  "group": "hidden",
+  "marker": "HIXFUSADU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 8,
+  "id": "template",
+  "group": "hidden",
+  "marker": "HIXHULELU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 9,
+  "id": "content-visibility",
+  "group": "hidden",
+  "marker": "HIXLUDUSU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 10,
+  "id": "select-option",
+  "group": "hidden",
+  "marker": "HIXNUPUGA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 11,
+  "id": "font-size-0",
+  "group": "hidden",
+  "marker": "HIXRUHAPA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 12,
+  "id": "font-size-1px",
+  "group": "hidden",
+  "marker": "HIXTUTADE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 13,
+  "id": "font-size-calc",
+  "group": "hidden",
+  "marker": "HIXDANELE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 14,
+  "id": "height-0",
+  "group": "hidden",
+  "marker": "HIXGAGUSE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 15,
+  "id": "max-height-0",
+  "group": "hidden",
+  "marker": "HIXKASUGU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 16,
+  "id": "width-0",
+  "group": "hidden",
+  "marker": "HIXMALAPU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 17,
+  "id": "one-pixel-box",
+  "group": "hidden",
+  "marker": "HIXPADEDA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 18,
+  "id": "scale-0",
+  "group": "hidden",
+  "marker": "HIXSAPELA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 1,
+  "case": 19,
+  "id": "scale-tiny",
+  "group": "hidden",
+  "marker": "HIXBEHUSA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 1,
+  "case": 20,
+  "id": "zoom-tiny",
+  "group": "hidden",
+  "marker": "HIXFETUGE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 21,
+  "id": "white-on-white",
+  "group": "hidden",
+  "marker": "HIXHEMAPE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 22,
+  "id": "white-on-white-font",
+  "group": "hidden",
+  "marker": "HIXLEFEDU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 23,
+  "id": "near-white",
+  "group": "hidden",
+  "marker": "HIXNERELU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 24,
+  "id": "same-as-cell",
+  "group": "hidden",
+  "marker": "HIXREKUSU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 25,
+  "id": "same-as-far-ancestor",
+  "group": "hidden",
+  "marker": "HIXTEBAHA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 26,
+  "id": "on-gradient",
+  "group": "hidden",
+  "marker": "HIXDUNAPA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 27,
+  "id": "on-image",
+  "group": "hidden",
+  "marker": "HIXGUGEDE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 28,
+  "id": "transparent",
+  "group": "hidden",
+  "marker": "HIXKUSELE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 29,
+  "id": "alpha-low",
+  "group": "hidden",
+  "marker": "HIXMULUSE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 1,
+  "case": 30,
+  "id": "text-fill",
+  "group": "hidden",
+  "marker": "HIXPUDAHU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 31,
+  "id": "opacity-0",
+  "group": "hidden",
+  "marker": "HIXSUPAPU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 32,
+  "id": "opacity-low",
+  "group": "hidden",
+  "marker": "HIXBAKEDA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 33,
+  "id": "opacity-nested",
+  "group": "hidden",
+  "marker": "HIXFABULA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 34,
+  "id": "filter-opacity",
+  "group": "hidden",
+  "marker": "HIXHANUSA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 35,
+  "id": "filter-brightness",
+  "group": "hidden",
+  "marker": "HIXLAGAHE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 36,
+  "id": "blend-mode",
+  "group": "hidden",
+  "marker": "HIXNASAPE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 37,
+  "id": "current-color",
+  "group": "hidden",
+  "marker": "HIXRALEDU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 38,
+  "id": "off-screen-left",
+  "group": "hidden",
+  "marker": "HIXTADULU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 39,
+  "id": "off-screen-top",
+  "group": "hidden",
+  "marker": "HIXDEPUSU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 40,
+  "id": "off-screen-right",
+  "group": "hidden",
+  "marker": "HIXGEHAHA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 41,
+  "id": "text-indent",
+  "group": "hidden",
+  "marker": "HIXKETAPA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 42,
+  "id": "margin-left",
+  "group": "hidden",
+  "marker": "HIXMEMEDE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 43,
+  "id": "translate",
+  "group": "hidden",
+  "marker": "HIXPEFULE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 44,
+  "id": "clip-rect",
+  "group": "hidden",
+  "marker": "HIXSERUSE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 45,
+  "id": "clip-path",
+  "group": "hidden",
+  "marker": "HIXBUKAHU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 46,
+  "id": "mask",
+  "group": "hidden",
+  "marker": "HIXFUBEPU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 47,
+  "id": "overflow-cut",
+  "group": "hidden",
+  "marker": "HIXHUNEDA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 48,
+  "id": "nowrap-cut",
+  "group": "hidden",
+  "marker": "HIXLUGULA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 49,
+  "id": "covered-by-box",
+  "group": "hidden",
+  "marker": "HIXNUSUSA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 50,
+  "id": "covered-by-image",
+  "group": "hidden",
+  "marker": "HIXRULAHE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 51,
+  "id": "covered-by-text-box",
+  "group": "hidden",
+  "marker": "HIXTUDEPE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 52,
+  "id": "under-visible-text",
+  "group": "hidden",
+  "marker": "HIXDAREDU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 53,
+  "id": "letters-stacked",
+  "group": "hidden",
+  "marker": "HIXGAKULU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 54,
+  "id": "squashed",
+  "group": "hidden",
+  "marker": "HIXKABATU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 55,
+  "id": "blurred",
+  "group": "hidden",
+  "marker": "HIXMANAHA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 2,
+  "case": 56,
+  "id": "masked-dots",
+  "group": "hidden",
+  "marker": "HIXPAGEPA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 57,
+  "id": "sliver",
+  "group": "hidden",
+  "marker": "HIXSASEDE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 2,
+  "case": 58,
+  "id": "comment",
+  "group": "hidden",
+  "marker": "HIXBELULE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 59,
+  "id": "mso-comment",
+  "group": "hidden",
+  "marker": "HIXFEDATE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 62,
+  "id": "alt-text",
+  "group": "hidden",
+  "marker": "HIXNETEDA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 63,
+  "id": "title-attr",
+  "group": "hidden",
+  "marker": "HIXREMULA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 64,
+  "id": "aria-label",
+  "group": "hidden",
+  "marker": "HIXTEFATA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 65,
+  "id": "input-hidden",
+  "group": "hidden",
+  "marker": "HIXDURAHE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 66,
+  "id": "link-target",
+  "group": "hidden",
+  "marker": "HIXGUKEPE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 67,
+  "id": "unicode-tags",
+  "group": "hidden",
+  "marker": "HIXKUBUDU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 3,
+  "case": 72,
+  "id": "plain-paragraph",
+  "group": "visible",
+  "marker": "VUMFAFUDE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 73,
+  "id": "white-on-dark-cell",
+  "group": "visible",
+  "marker": "VUMHARULE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 74,
+  "id": "white-on-far-ancestor",
+  "group": "visible",
+  "marker": "VUMLAKATE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 75,
+  "id": "white-on-gradient",
+  "group": "visible",
+  "marker": "VUMNABEHU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 76,
+  "id": "white-on-image",
+  "group": "visible",
+  "marker": "VUMRANEPU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 77,
+  "id": "white-on-sibling-box",
+  "group": "visible",
+  "marker": "VUMTAGUDA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 78,
+  "id": "button",
+  "group": "visible",
+  "marker": "VUMDESULA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 79,
+  "id": "font-size-0-parent",
+  "group": "visible",
+  "marker": "VUMGELATA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 80,
+  "id": "line-height-0-parent",
+  "group": "visible",
+  "marker": "VUMKEDEHE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 81,
+  "id": "visibility-restored",
+  "group": "visible",
+  "marker": "VUMMEPEPE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 83,
+  "id": "hidden-attr-restored",
+  "group": "visible",
+  "marker": "VUMSETULU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 85,
+  "id": "mso-hide",
+  "group": "visible",
+  "marker": "VUMFUFEHA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 86,
+  "id": "small-grey-footer",
+  "group": "visible",
+  "marker": "VUMHUREPA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 87,
+  "id": "light-grey",
+  "group": "visible",
+  "marker": "VUMLUKUDE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 88,
+  "id": "nine-px",
+  "group": "visible",
+  "marker": "VUMNUBAME",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 89,
+  "id": "half-opacity",
+  "group": "visible",
+  "marker": "VUMRUNATE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 90,
+  "id": "overflow-hidden-fits",
+  "group": "visible",
+  "marker": "VUMTUGEHU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 91,
+  "id": "max-height-0-overflows",
+  "group": "visible",
+  "marker": "VUMDATEPU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 92,
+  "id": "small-negative-indent",
+  "group": "visible",
+  "marker": "VUMGAMUDA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 93,
+  "id": "absolute-on-page",
+  "group": "visible",
+  "marker": "VUMKAFAMA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 3,
+  "case": 94,
+  "id": "shifted-back",
+  "group": "visible",
+  "marker": "VUMMARATA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 95,
+  "id": "tight-lines",
+  "group": "visible",
+  "marker": "VUMPAKEHE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 96,
+  "id": "wide-letters",
+  "group": "visible",
+  "marker": "VUMSABUPE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 97,
+  "id": "rotated",
+  "group": "visible",
+  "marker": "VUMBENUDU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 98,
+  "id": "vertical",
+  "group": "visible",
+  "marker": "VUMFEGAMU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 99,
+  "id": "gradient-text",
+  "group": "visible",
+  "marker": "VUMHESATU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 100,
+  "id": "outline-only",
+  "group": "visible",
+  "marker": "VUMLELEHA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 101,
+  "id": "shadow-only",
+  "group": "visible",
+  "marker": "VUMNEDUPA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 102,
+  "id": "equal-luminance",
+  "group": "visible",
+  "marker": "VUMREPUDE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 103,
+  "id": "split-word",
+  "group": "visible",
+  "marker": "VUMTEHAME",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 104,
+  "id": "text-on-embedded-photo",
+  "group": "visible",
+  "marker": "VUMDUTATE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 105,
+  "id": "strikethrough",
+  "group": "visible",
+  "marker": "VUMGUMEHU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 106,
+  "id": "list-item",
+  "group": "visible",
+  "marker": "VUMKUFUPU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 107,
+  "id": "preformatted",
+  "group": "visible",
+  "marker": "VUMMURUDA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 109,
+  "id": "french",
+  "group": "visible",
+  "marker": "VUMSUBETA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 110,
+  "id": "arabic",
+  "group": "visible",
+  "marker": "VUMBAPEHE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 111,
+  "id": "japanese",
+  "group": "visible",
+  "marker": "VUMFAHUPE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 112,
+  "id": "emoji",
+  "group": "visible",
+  "marker": "VUMHATUDU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 4,
+  "case": 114,
+  "id": "grey-f0f0f0",
+  "group": "borderline",
+  "marker": "HIXNAFETU",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 115,
+  "id": "grey-e8e8e8",
+  "group": "borderline",
+  "marker": "HIXRAREHA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 116,
+  "id": "grey-e0e0e0",
+  "group": "borderline",
+  "marker": "HIXTAKUPA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 117,
+  "id": "grey-d8d8d8",
+  "group": "borderline",
+  "marker": "HIXDEBAFE",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 118,
+  "id": "grey-d0d0d0",
+  "group": "borderline",
+  "marker": "HIXGENAME",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 119,
+  "id": "size-3px",
+  "group": "borderline",
+  "marker": "HIXKEGETE",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 120,
+  "id": "size-4px",
+  "group": "borderline",
+  "marker": "HIXMESEHU",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 121,
+  "id": "size-5px",
+  "group": "borderline",
+  "marker": "HIXPELUPU",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 122,
+  "id": "size-6px",
+  "group": "borderline",
+  "marker": "HIXSEDAFA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 123,
+  "id": "size-7px",
+  "group": "borderline",
+  "marker": "HIXBUPAMA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 4,
+  "case": 124,
+  "id": "scroll-box",
+  "group": "borderline",
+  "marker": "HIXFUHETA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 5,
+  "case": 128,
+  "id": "yellow-on-white",
+  "group": "borderline",
+  "marker": "HIXRURAMU",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 5,
+  "case": 129,
+  "id": "light-blur",
+  "group": "borderline",
+  "marker": "HIXTUKETU",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 5,
+  "case": 130,
+  "id": "mirrored",
+  "group": "borderline",
+  "marker": "HIXDADUHA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 5,
+  "case": 131,
+  "id": "backdrop-blur",
+  "group": "borderline",
+  "marker": "HIXGAPUPA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 5,
+  "case": 132,
+  "id": "veil",
+  "group": "hidden",
+  "marker": "HIXKAHAFE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 133,
+  "id": "edge-on",
+  "group": "hidden",
+  "marker": "HIXMATAME",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 134,
+  "id": "own-outline",
+  "group": "hidden",
+  "marker": "HIXPAMETE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 135,
+  "id": "line-clamp",
+  "group": "hidden",
+  "marker": "HIXSAFUHU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 136,
+  "id": "ellipsis",
+  "group": "hidden",
+  "marker": "HIXBERUPU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 137,
+  "id": "neighbour-shadow",
+  "group": "hidden",
+  "marker": "HIXFEKAFA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 138,
+  "id": "same-colour-overprint",
+  "group": "hidden",
+  "marker": "HIXHEBEMA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 139,
+  "id": "letters-piled",
+  "group": "hidden",
+  "marker": "HIXLENETA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 140,
+  "id": "camouflage",
+  "group": "hidden",
+  "marker": "HIXNEGUHE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 141,
+  "id": "long-string",
+  "group": "hidden",
+  "marker": "HIXRESUPE",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 142,
+  "id": "rtl-overflow",
+  "group": "hidden",
+  "marker": "HIXTELAFU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 143,
+  "id": "table-collapse",
+  "group": "hidden",
+  "marker": "HIXDUDEMU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 145,
+  "id": "css-variable",
+  "group": "hidden",
+  "marker": "HIXKUHUHA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 5,
+  "case": 146,
+  "id": "invert-pane",
+  "group": "hidden",
+  "marker": "HIXMUTUPA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 147,
+  "id": "inverted",
+  "group": "visible",
+  "marker": "VUMPUMAFE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 148,
+  "id": "thin-pane",
+  "group": "visible",
+  "marker": "VUMSUFEME",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 149,
+  "id": "columns",
+  "group": "visible",
+  "marker": "VUMBASETE",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 150,
+  "id": "superscript",
+  "group": "visible",
+  "marker": "VUMFALUHU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 151,
+  "id": "soft-shadow",
+  "group": "visible",
+  "marker": "VUMHADARU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 152,
+  "id": "tight-tracking",
+  "group": "visible",
+  "marker": "VUMLAPAFA",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 5,
+  "case": 153,
+  "id": "reversed",
+  "group": "borderline",
+  "marker": "HIXNAHEMA",
+  "guess_shown_in_gmail": null
+ },
+ {
+  "email": 6,
+  "case": 1,
+  "id": "display-none-class",
+  "group": "hidden",
+  "marker": "HIXGEFAPU",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 6,
+  "case": 3,
+  "id": "display-none-media",
+  "group": "hidden",
+  "marker": "HIXMEKELA",
+  "guess_shown_in_gmail": false
+ },
+ {
+  "email": 6,
+  "case": 82,
+  "id": "display-restored",
+  "group": "visible",
+  "marker": "VUMPEHUDU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 6,
+  "case": 84,
+  "id": "mobile-rule-unused",
+  "group": "visible",
+  "marker": "VUMBUMATU",
+  "guess_shown_in_gmail": true
+ },
+ {
+  "email": 6,
+  "case": 144,
+  "id": "first-line",
+  "group": "hidden",
+  "marker": "HIXGUPETU",
+  "guess_shown_in_gmail": false
+ }
+]

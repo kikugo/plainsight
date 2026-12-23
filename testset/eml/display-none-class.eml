@@ -1,0 +1,13 @@
+From: Dana Park <dana@example.com>
+To: Sam Reed <sam@example.org>
+Subject: [plainsight] display-none-class
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Message-ID: <display-none-class@plainsight.example.com>
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"utf-8"><style>.x9{display:none}</=
+style></head><body style=3D"margin:16px;font-family:Arial,sans-serif;font-siz=
+e:16px;background:#fff;color:#111"><p>The review is on Wednesday, room VUMGEF=
+APU.</p><p class=3D"x9">HIXGEFAPU</p><p>See you there.</p></body></html>
