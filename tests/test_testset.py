@@ -99,3 +99,11 @@ def test_a_tool_that_only_takes_html_gets_html():
     seen = []
     r = score.score(lambda data: seen.append(data) or "", html=True, only=["plain-paragraph", "plain-part", "plain-only"])
     assert len(seen) == 1 and seen[0].startswith(b"<!DOCTYPE html>") and r["not_scored"] == 2
+
+
+def test_a_python_tool_runs_in_the_callers_own_thread():
+    # Some tools, such as ones that drive a browser, stop working in any other thread.
+    import threading
+    seen = set()
+    score.score(lambda data: seen.add(threading.current_thread()) or "", only=["plain-paragraph", "display-none"])
+    assert seen == {threading.current_thread()}

@@ -72,8 +72,11 @@ def score(tool: Callable[[bytes], str], view: str = "browser", only: Optional[li
         except Exception as e:
             return case, want, "", f"{type(e).__name__}: {e}"
 
-    with ThreadPoolExecutor(max(1, jobs)) as pool:
-        done = list(pool.map(run, cases))
+    if jobs > 1:
+        with ThreadPoolExecutor(jobs) as pool:
+            done = list(pool.map(run, cases))
+    else:
+        done = [run(case) for case in cases]   # in this thread, because some tools only work there
     for case, want, text, error in done:
         if want is None:
             result["not_scored"] += 1
