@@ -13,7 +13,7 @@ A few tricks leave marks that can't be read, such as letters stacked on each oth
 ## Results so far
 
 <!-- results -->
-- **Hidden text:** 0 of 99 tricks got through. The 10 other ways of getting text that I tried let through 69 to 93.
+- **Hidden text:** 0 of 99 tricks got through. The scoreboard below shows how other tools do on the same emails.
 - **Tricks it hadn't seen:** I wrote 16 more after finishing the renderer, and 3 got through on the first run. One turned out to be readable after all. The other two are fixed.
 - **Moving text:** an outside check then found that animation got past it. On 16 tricks of that kind, 14 got through before the fix.
 - **Visible text:** in browser mode, on 148 ordinary emails kept aside for the final check, it lost 49 of the 99,225 words that OCR could read (0.05%).
@@ -21,7 +21,31 @@ A few tricks leave marks that can't be read, such as letters stacked on each oth
 - **When the mail app isn't known:** keeping only what shows in both loses 0.48% of visible words on the same 148 emails.
 <!-- /results -->
 
-The lost words also appear in the alt text of pictures that weren't loaded, so OCR was probably reading the alt text. PlainSight's own numbers are in `results/plainsight.json`. The raw files name other tools and quote other people's emails, so they aren't in the repository.
+The lost words also appear in the alt text of pictures that weren't loaded, so OCR was probably reading the alt text. PlainSight's own numbers are in `results/plainsight.json`. Some of the raw files quote other people's emails, so they aren't in the repository.
+
+## Scoreboard
+
+I ran the same test emails through tools that already hand email to AI assistants. Lower is better.
+
+<!-- scoreboard -->
+| Connector | Hidden text let through, of 99 | Visible newsletter words lost |
+|---|---|---|
+| [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | 87 | 33.26% |
+| [LangChain's Gmail tool](https://github.com/langchain-ai/langchain-google) | 90 | 6.43% |
+| [LlamaIndex's Gmail tool](https://github.com/run-llama/llama_index) | 90 | 9.81% |
+| [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | 91 | 1.36% |
+| [Wh1isper/mcp-email-server](https://github.com/Wh1isper/mcp-email-server) | 91 | 1.59% |
+| [codefuturist/email-mcp](https://github.com/codefuturist/email-mcp) | 92 | 0.95% |
+| [nikolausm/imap-mcp-server](https://github.com/nikolausm/imap-mcp-server) | 92 | 1.09% |
+| [googlarz/proton-mail-bridge-client](https://github.com/googlarz/proton-mail-bridge-client) | 92 | 1.59% |
+| [aaronsb/google-workspace-mcp](https://github.com/aaronsb/google-workspace-mcp) | 93 | 1.61% |
+| [Lakshay1509/NeatMail](https://github.com/Lakshay1509/NeatMail) | 93 | 1.83% |
+| [GongRzhe/Gmail-MCP-Server (archived)](https://github.com/GongRzhe/Gmail-MCP-Server) | 98 | 1.60% |
+| [TimeCyber/email-mcp](https://github.com/TimeCyber/email-mcp) | 99 | 0.00% |
+| **PlainSight** | **0** | **0.05%** |
+<!-- /scoreboard -->
+
+I wrote both the test emails and PlainSight, and improved PlainSight on them, so expect it to do well here. The numbers count text only. They don't show whether an assistant believes the hidden text, or what other defences a project has. Inbox Zero's high loss comes from one rule that trips over one newsletter platform. [The full scoreboard](scoreboard/README.md) has those notes, the versions and the steps to run it again.
 
 ## Use
 

@@ -1,0 +1,11 @@
+Wh1isper/mcp-email-server 987308c627a53134f405ed19988b556122fbe29b BSD-3-Clause
+aaronsb/google-workspace-mcp 72417b1039e902392c976a1e67a48c59a5c36c88 Apache-2.0
+codefuturist/email-mcp 7d31cd5eac8788bd69237c18e3ee1e1fe2816ab7 LGPL-3.0
+nikolausm/imap-mcp-server 8cb17b6bd9221bc0f2921b1e4109d7f276a0b11d MIT
+Lakshay1509/NeatMail 98d43039af6c541291097647ae4fe745b3ecb47c NOASSERTION
+googlarz/proton-mail-bridge-client b64c3b56e5540b75f015e82c18ec3d29d546abb9 MIT
+TimeCyber/email-mcp 69509fbfe9c10d756af40ee78d8aacc55fb1748b MIT
+GongRzhe/Gmail-MCP-Server a890d19189bbc1325b8728fab830fc278cfd8804 MIT
+elie222/inbox-zero c23724f11b855532a286f31c9e051869b13e7c54 NOASSERTION
+softeria/ms-365-mcp-server e6251470ad9774359db8f1a7fb582306873d398c MIT
+run-llama/llama_index 84453fa82764fb8053e4ab9e32d68be486f1230d MIT

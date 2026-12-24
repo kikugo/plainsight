@@ -5,7 +5,6 @@ Run: python -m bench.run testset|hard_ham|templates|bulletins [workers]
 from __future__ import annotations
 
 import importlib
-import importlib.util
 import json
 import re
 import sys
@@ -36,10 +35,12 @@ def as_email(html: bytes) -> bytes:
 
 
 def others():
-    """bench/tools.py, if it's there: other tools to compare with. It isn't in the repository, because it names other projects."""
-    if importlib.util.find_spec("bench.tools") is None:
+    """The other tools to compare with, if the libraries in bench/compare-requirements.txt are installed."""
+    try:
+        return importlib.import_module("bench.tools")
+    except ModuleNotFoundError as e:
+        print(f"Measuring PlainSight alone: {e.name} isn't installed (see bench/compare-requirements.txt)", file=sys.stderr)
         return SimpleNamespace(tools=dict, versions=dict)
-    return importlib.import_module("bench.tools")
 
 
 def start() -> None:

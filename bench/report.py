@@ -139,7 +139,7 @@ def main() -> None:
     a, b = lost(everything, "PlainSight")
     rivals = [t for t in names if not t.startswith("PlainSight") and t != "raw HTML"]
     low, high = (f(sum(e["let_through"][t] for e in page) for t in rivals) for f in (min, max))
-    text = (f"- **Hidden text:** {sum(e['let_through']['PlainSight'] for e in page)} of {len(page)} tricks got through. The {len(rivals)} other ways of getting text that I tried let through {low} to {high}.\n"
+    text = (f"- **Hidden text:** {sum(e['let_through']['PlainSight'] for e in page)} of {len(page)} tricks got through. The scoreboard below shows how other tools do on the same emails.\n"
             f"- **Tricks it hadn't seen:** I wrote {n_first} more after finishing the renderer, and {len(leaks)} got through on the first run. One turned out to be readable after all. The other two are fixed.\n"
             f"- **Moving text:** an outside check then found that animation got past it. On {n3} tricks of that kind, {len(gone)} got through before the fix.\n"
             f"- **Visible text:** in browser mode, on {len(everything)} ordinary emails kept aside for the final check, it lost {a} of the {b:,} words that OCR could read ({pct(a, b)}).")

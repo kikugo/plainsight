@@ -1,0 +1,7 @@
+beautifulsoup4==4.15.0
+html2text==2025.4.15
+inscriptis==2.9.0
+markdownify==1.2.4
+trafilatura==2.4.0
+cloaked==0.1.0; python_version >= '3.13'
+langmail==1.0.1

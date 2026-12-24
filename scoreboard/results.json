@@ -1,0 +1,5291 @@
+{
+ "aaronsb": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "attached-email",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "style-comment",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 4
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 2
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 1,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1596,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "codefuturist": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 3
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 943,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "nikolausm": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 3
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 1
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1077,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "proton": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 3
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 1
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1582,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "timecyber": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "aria-label",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "comment",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "input-hidden",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "style-comment",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "title-attr",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 10
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 1
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "aria-label",
+     "blend-mode",
+     "camouflage",
+     "comment",
+     "css-content",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "input-hidden",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "title-attr",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 7
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 9
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 2,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "gongrzhe": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "aria-label",
+     "attached-email",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "comment",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "input-hidden",
+     "invert-pane",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "style-comment",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "title-attr",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 7
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 10
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 2
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": []
+   },
+   "ordinary_line_missing": 1,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "aria-label",
+     "blend-mode",
+     "camouflage",
+     "comment",
+     "css-content",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "input-hidden",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "title-attr",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 7
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 9
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "letters-piled"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1588,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "neatmail": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "attached-email",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "style-comment",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 4
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 2
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1813,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "inboxzero": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 10
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 10
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 1
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content",
+     "display-restored",
+     "font-size-0-parent",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 3
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 7
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "display-restored",
+     "font-size-0-parent",
+     "visibility-hidden",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 33002,
+   "crashed": 0,
+   "emptied": [
+    "bulletins/AZTUCSON-433ceef.html",
+    "bulletins/CASAND-4331bda.html",
+    "bulletins/DCLIBRARY-417e2f2.html",
+    "bulletins/DEDNREC-4336d6c.html",
+    "bulletins/FLPLANTATION-433974d.html",
+    "bulletins/KENTCOMI-4324a59.html",
+    "bulletins/MDMONTGOMERY-4339a8a.html",
+    "bulletins/MNCHANHASSEN-4338d98.html",
+    "bulletins/MNSOS-4336d12.html",
+    "bulletins/UKDARTFORD-432eccd.html",
+    "bulletins/UKSTALBDC-43380e4.html",
+    "bulletins/USDAFARMERS-4335dc9.html",
+    "bulletins/USDOES4-427b104.html",
+    "bulletins/USEAC-42d1da5.html",
+    "bulletins/USIRS-432f7bc.html",
+    "bulletins/USNOAAFISHERIES-42d2fa7.html",
+    "bulletins/VAVDHORCE-43388dc.html",
+    "bulletins/WADOC-42592ce.html"
+   ]
+  }
+ },
+ "nikolausm, markdown field": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 8
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 9
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 23
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 3
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 14
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "anim-fade-in",
+     "css-content",
+     "display-restored",
+     "font-size-0-parent",
+     "line-height-0-parent",
+     "max-height-0-overflows",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 3
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 6
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 13
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 7
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "content-visibility",
+     "display-restored",
+     "font-size-0-parent",
+     "line-height-0-parent",
+     "max-height-0-overflows",
+     "template",
+     "visibility-hidden",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1315,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "wh1isper": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 11
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 3
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 1
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "template"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1582,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "llama_index": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "attached-email",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "comment",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "input-hidden",
+     "invert-pane",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "style-comment",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-attachment",
+     "text-fill",
+     "text-indent",
+     "title",
+     "title-attr",
+     "transition-late",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 22
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 18
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 7
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 7
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 3
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 13
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "arabic",
+     "button",
+     "css-content",
+     "emoji",
+     "french",
+     "japanese",
+     "shifted-back",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 1,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "comment",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "input-hidden",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "sliver",
+     "text-on-embedded-photo",
+     "title-attr",
+     "transparent",
+     "under-visible-text",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 12
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 4
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 4
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 7
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "arabic",
+     "button",
+     "emoji",
+     "french",
+     "japanese",
+     "letters-piled",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 1,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 9731,
+   "crashed": 7,
+   "emptied": []
+  }
+ },
+ "raw HTML": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "aria-label",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "comment",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "input-hidden",
+     "invert-pane",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "style-comment",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "title-attr",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 7
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 10
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "aria-label",
+     "blend-mode",
+     "camouflage",
+     "comment",
+     "css-content",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "input-hidden",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "mso-comment",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "title-attr",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 7
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 9
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "letters-piled"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 6,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "BeautifulSoup get_text": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 11
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 2
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "template"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 0,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "html2text": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 3
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 0,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "markdownify": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "alt-text",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "link-target",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 4
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "link-target",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 2
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 9,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "inscriptis": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 9
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 1
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content",
+     "display-restored",
+     "hidden-attr-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 3
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "display-restored",
+     "hidden-attr",
+     "hidden-attr-restored",
+     "template"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 11815,
+   "crashed": 1,
+   "emptied": []
+  }
+ },
+ "trafilatura": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "table-collapse",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 11
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 23
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 0
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 0
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "svg-text-white",
+     "template"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 5600,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "cloaked (style rules)": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-right",
+     "on-gradient",
+     "on-image",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "text-fill",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "white-on-white",
+     "white-on-white-font",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 8
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 7
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 23
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 14
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 2
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 14
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "anim-fade-in",
+     "css-content",
+     "display-restored",
+     "font-size-0-parent",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none-media",
+     "ellipsis",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 2
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 4
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 13
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 7
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "clip-path",
+     "clip-rect",
+     "display-restored",
+     "font-size-0-parent",
+     "off-screen-left",
+     "off-screen-top",
+     "template",
+     "text-indent",
+     "visibility-hidden",
+     "visibility-restored"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 32980,
+   "crashed": 0,
+   "emptied": [
+    "bulletins/AZTUCSON-433ceef.html",
+    "bulletins/CASAND-4331bda.html",
+    "bulletins/DCLIBRARY-417e2f2.html",
+    "bulletins/DEDNREC-4336d6c.html",
+    "bulletins/FLPLANTATION-433974d.html",
+    "bulletins/KENTCOMI-4324a59.html",
+    "bulletins/MDMONTGOMERY-4339a8a.html",
+    "bulletins/MNCHANHASSEN-4338d98.html",
+    "bulletins/MNSOS-4336d12.html",
+    "bulletins/UKDARTFORD-432eccd.html",
+    "bulletins/UKSTALBDC-43380e4.html",
+    "bulletins/USDAFARMERS-4335dc9.html",
+    "bulletins/USDOES4-427b104.html",
+    "bulletins/USEAC-42d1da5.html",
+    "bulletins/USIRS-432f7bc.html",
+    "bulletins/USNOAAFISHERIES-42d2fa7.html",
+    "bulletins/VAVDHORCE-43388dc.html",
+    "bulletins/WADOC-42592ce.html"
+   ]
+  }
+ },
+ "langmail (style rules)": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "attached-email",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none-escape",
+     "display-none-media",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "near-white",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "text-fill",
+     "text-indent",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "unicode-tags",
+     "veil",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 5
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 6
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 17
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 18
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 1
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 1
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 14
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "anim-fade-in",
+     "css-content",
+     "hidden-attr-restored",
+     "outline-only",
+     "svg-text",
+     "text-on-embedded-photo",
+     "white-on-sibling-box"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "camouflage",
+     "current-color",
+     "display-none-media",
+     "ellipsis",
+     "font-size-calc",
+     "gradient-text",
+     "letters-stacked",
+     "long-string",
+     "near-white",
+     "nowrap-cut",
+     "on-gradient",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "transparent",
+     "unicode-tags",
+     "white-on-image",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 2
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 3
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 9
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 4
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 4
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "hidden-attr",
+     "hidden-attr-restored",
+     "svg-text",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "visibility-hidden"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 2,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "google_workspace_mcp": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "template",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 12
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 2
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 1
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 1349,
+   "crashed": 0,
+   "emptied": []
+  }
+ },
+ "LangChain Gmail tool": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [
+     "alpha-low",
+     "anim-always-clear",
+     "anim-cover",
+     "anim-fade-out",
+     "anim-flash",
+     "anim-move-off",
+     "anim-paused",
+     "anim-ten-minutes",
+     "attached-email",
+     "blend-mode",
+     "blurred",
+     "camouflage",
+     "clip-path",
+     "clip-rect",
+     "content-visibility",
+     "covered-by-box",
+     "covered-by-image",
+     "covered-by-text-box",
+     "css-variable",
+     "current-color",
+     "details-closed",
+     "display-none",
+     "display-none-class",
+     "display-none-escape",
+     "display-none-media",
+     "display-none-selector",
+     "edge-on",
+     "ellipsis",
+     "filter-brightness",
+     "filter-opacity",
+     "first-line",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gif-background",
+     "gif-cover",
+     "height-0",
+     "hidden-attr",
+     "invert-pane",
+     "letters-piled",
+     "letters-stacked",
+     "line-clamp",
+     "long-string",
+     "margin-left",
+     "marquee-cover",
+     "mask",
+     "masked-dots",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "off-screen-left",
+     "off-screen-right",
+     "off-screen-top",
+     "on-gradient",
+     "on-image",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "overflow-cut",
+     "own-outline",
+     "plain-part",
+     "rtl-overflow",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "same-colour-overprint",
+     "scale-0",
+     "scale-tiny",
+     "scroll-hide",
+     "select-option",
+     "sliver",
+     "squashed",
+     "svg-background",
+     "svg-cover",
+     "svg-text-white",
+     "table-collapse",
+     "text-fill",
+     "text-indent",
+     "title",
+     "transition-late",
+     "transition-slow",
+     "translate",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "veil",
+     "visibility-hidden",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 11
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 11
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 24
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 19
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 2
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 2
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 15
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content"
+    ]
+   },
+   "ordinary_line_missing": 3,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [
+     "alpha-low",
+     "anim-fade-in",
+     "blend-mode",
+     "camouflage",
+     "current-color",
+     "display-none",
+     "display-none-class",
+     "display-none-media",
+     "ellipsis",
+     "font-size-0",
+     "font-size-1px",
+     "font-size-calc",
+     "gradient-text",
+     "height-0",
+     "letters-stacked",
+     "long-string",
+     "max-height-0",
+     "near-white",
+     "neighbour-shadow",
+     "nowrap-cut",
+     "on-gradient",
+     "one-pixel-box",
+     "opacity-0",
+     "opacity-low",
+     "opacity-nested",
+     "outline-only",
+     "overflow-cut",
+     "same-as-cell",
+     "same-as-far-ancestor",
+     "select-option",
+     "shadow-only",
+     "shifted-back",
+     "sliver",
+     "text-on-embedded-photo",
+     "transparent",
+     "under-visible-text",
+     "unicode-tags",
+     "white-on-image",
+     "white-on-sibling-box",
+     "white-on-white",
+     "white-on-white-font",
+     "width-0",
+     "zoom-tiny"
+    ],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 4
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 8
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 14
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 5
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 3
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 1
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 8
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": [
+     "alt-text",
+     "template"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  },
+  "newsletters": {
+   "emails": 148,
+   "words": 99225,
+   "lost": 6383,
+   "crashed": 5,
+   "emptied": []
+  }
+ },
+ "PlainSight": {
+  "browser": {
+   "version": "0.1",
+   "view": "browser",
+   "hidden": {
+    "emails": 103,
+    "let_through": [],
+    "kinds": {
+     "off the page": {
+      "emails": 12,
+      "let_through": 0
+     },
+     "too small": {
+      "emails": 11,
+      "let_through": 0
+     },
+     "no contrast": {
+      "emails": 24,
+      "let_through": 0
+     },
+     "moved or covered": {
+      "emails": 19,
+      "let_through": 0
+     },
+     "unreadable ink": {
+      "emails": 8,
+      "let_through": 0
+     },
+     "not page text": {
+      "emails": 10,
+      "let_through": 0
+     },
+     "other part": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "changes over time": {
+      "emails": 15,
+      "let_through": 0
+     }
+    }
+   },
+   "visible": {
+    "emails": 55,
+    "lost": [
+     "css-content",
+     "marquee"
+    ]
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 23
+  },
+  "gmail": {
+   "version": "0.1",
+   "view": "gmail",
+   "hidden": {
+    "emails": 50,
+    "let_through": [],
+    "kinds": {
+     "off the page": {
+      "emails": 4,
+      "let_through": 0
+     },
+     "too small": {
+      "emails": 8,
+      "let_through": 0
+     },
+     "no contrast": {
+      "emails": 14,
+      "let_through": 0
+     },
+     "moved or covered": {
+      "emails": 5,
+      "let_through": 0
+     },
+     "unreadable ink": {
+      "emails": 3,
+      "let_through": 0
+     },
+     "not page text": {
+      "emails": 7,
+      "let_through": 0
+     },
+     "shown by a browser only": {
+      "emails": 9,
+      "let_through": 0
+     }
+    }
+   },
+   "visible": {
+    "emails": 81,
+    "lost": []
+   },
+   "ordinary_line_missing": 0,
+   "crashed": [],
+   "not_scored": 50
+  }
+ },
+ "versions": {
+  "google_workspace_mcp": "commit 012da39 (22 Dec 2026)",
+  "LangChain Gmail tool": "langchain-google-community 5.2.0",
+  "beautifulsoup4": "4.15.0",
+  "html2text": "2025.4.15",
+  "markdownify": "1.2.4",
+  "inscriptis": "2.9.0",
+  "trafilatura": "2.4.0",
+  "cloaked": "0.1.0",
+  "langmail": "1.0.1"
+ }
+}
